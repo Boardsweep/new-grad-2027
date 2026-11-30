@@ -1,5 +1,37 @@
 [
  {
+  "company": "General Dynamics Mission Systems",
+  "title": "Electrical Engineer – Entry Level",
+  "location": "",
+  "pay": "$77,843–$86,358/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://careers-gdms.icims.com/jobs/85728/electrical-engineer-%e2%80%93-entry-level/job",
+  "date_posted": null,
+  "date_found": "2026-11-29T00:01:46.004000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Genuine Parts Company",
+  "title": "Engineer I",
+  "location": "Anaheim, CA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA-USA/Engineer-I_R26_0000038388",
+  "date_posted": "2026-11-28T05:54:24.807000+00:00",
+  "date_found": "2026-11-29T05:57:00.418000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "KeyBank",
   "title": "HR Analytics Rotational Analyst Program",
   "location": "Brooklyn, OH",
@@ -495,6 +527,22 @@
   "date_found": "2026-11-26T02:02:34.004000+00:00",
   "top_company": false,
   "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Enbridge",
+  "title": "Junior Engineering Technologist – Natural Gas",
+  "location": "Apex, NC",
+  "pay": "$28.50–$32/hr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Apex-NC-USA/Engineering-Technologist-I---Natural-Gas_73000-1",
+  "date_posted": "2026-11-26T01:47:24.289000+00:00",
+  "date_found": "2026-11-29T01:57:00.339000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -1221,6 +1269,55 @@
   "date_posted": "2026-11-25T07:14:47+00:00",
   "date_found": "2026-11-25T07:43:58.986000+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amentum",
+  "title": "Software Engineer 1",
+  "location": "Hanover, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176224",
+  "date_posted": "2026-11-25T06:54:42.217000+00:00",
+  "date_found": "2026-11-29T06:57:00.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Capital Group",
+  "title": "CAMPUS: Technology Support Analyst I (2027)",
+  "location": "New York",
+  "pay": "$80,073–$128,117/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/New-York/CAMPUS--Technology-Support-Analyst-I--2027-_JR7831",
+  "date_posted": "2026-11-25T03:54:16.711000+00:00",
+  "date_found": "2026-11-29T03:55:47.898000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "GEHA",
+  "title": "Associate Analytics Engineer",
+  "location": "Missouri-Remote",
+  "pay": "$74,683–$94,479/yr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://geha.wd5.myworkdayjobs.com/GEHACareers/job/Missouri-Remote/Associate-Analytics-Engineer_R-005360",
+  "date_posted": "2026-11-25T03:53:59.872000+00:00",
+  "date_found": "2026-11-29T03:55:47.898000+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -3754,6 +3851,23 @@
   "advanced_degree": false
  },
  {
+  "company": "Iowa State University",
+  "title": "Research and Development Engineer I",
+  "location": "Ames, IA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Research-and-Development-Engineer-I_R20268",
+  "date_posted": "2026-11-21T05:54:52.539000+00:00",
+  "date_found": "2026-11-29T05:57:00.418000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Advisor Group",
   "title": "Junior Trader",
   "location": "5 Locations",
@@ -3764,6 +3878,23 @@
   "url": "https://advisorgroup.wd1.myworkdayjobs.com/advisor_career_site/job/Atlanta-GA/Junior-Trader_R0005380",
   "date_posted": "2026-11-21T03:55:05.264000+00:00",
   "date_found": "2026-11-28T04:02:34.577000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fidelity National Information Services",
+  "title": "Implementation Analyst I, FIS University Program",
+  "location": "2 Locations",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-WI-MKE-4900/Implementation-Analyst-I--FIS-University-Program_JR0310466",
+  "date_posted": "2026-11-21T03:53:52.228000+00:00",
+  "date_found": "2026-11-29T03:55:47.898000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -4831,6 +4962,38 @@
   "advanced_degree": false
  },
  {
+  "company": "Fidelity National Information Services",
+  "title": "Mainframe Software Engineer I, COBOL",
+  "location": "4 Locations",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I--COBOL_JR0309079",
+  "date_posted": "2026-11-20T03:53:53.614000+00:00",
+  "date_found": "2026-11-29T03:55:47.898000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Copeland",
+  "title": "Junior Engineering and Quality Technician",
+  "location": "Kennesaw, GA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Kennesaw-GA-USA/Junior-Engineering-and-Quality-Technician_JR117634-1",
+  "date_posted": "2026-11-20T03:53:37.513000+00:00",
+  "date_found": "2026-11-29T03:55:47.898000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Resolve Tech Solutions",
   "title": "Junior SAP Support Engineer",
   "location": "US Remote -, TX",
@@ -5348,32 +5511,17 @@
   "advanced_degree": false
  },
  {
-  "company": "Global Infrastructure",
-  "title": "Graduate Engineering Designer, Water",
-  "location": "3 locations",
-  "pay": null,
+  "company": "SHI International",
+  "title": "Associate Solutions Engineer - AI",
+  "location": "Piscataway, NJ USA",
+  "pay": "$75k–$150k/yr",
   "tracks": [
-   "design"
+   "software",
+   "hardware"
   ],
-  "url": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Graduate-Engineering-Designer--Water_6793",
-  "date_posted": "2026-11-19T06:43:55.038000+00:00",
-  "date_found": "2026-11-22T06:44:44.490000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "American Cancer Society",
-  "title": "Associate Scientist, Data Analysis",
-  "location": "GA Atlanta",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://acs.wd5.myworkdayjobs.com/acscareers/job/GA-Atlanta/Associate-Scientist--Data-Analysis_JR3787-1",
-  "date_posted": "2026-11-19T02:42:10.992000+00:00",
-  "date_found": "2026-11-22T02:44:13.114000+00:00",
+  "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/Piscataway-NJ-USA/Associate-Solutions-Engineer---AI_JR4065",
+  "date_posted": "2026-11-19T02:42:20.881000+00:00",
+  "date_found": "2026-11-29T02:57:00.353000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -5938,6 +6086,22 @@
   "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Quality-Automation-Engineer-I---Enterprise-Payments---Global-Trade-Systems_R262325",
   "date_posted": "2026-11-18T01:44:16.910000+00:00",
   "date_found": "2026-11-26T02:02:34.004000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Torch Technologies",
+  "title": "Junior-Level Modeling & Simulation Software Engineer",
+  "location": "Huntsville, AL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Junior-Level-Modeling---Simulation-Software-Engineer_R2207",
+  "date_posted": "2026-11-18T01:41:11.709000+00:00",
+  "date_found": "2026-11-29T01:57:00.339000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -6921,102 +7085,6 @@
   "url": "https://unique.careers.hibob.com/jobs/e59dfdc2-da9d-4715-af0c-ed9512885d8d",
   "date_posted": "2026-11-16T13:04:38+00:00",
   "date_found": "2026-11-16T16:01:58.136000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Hewlett Packard Enterprise",
-  "title": "Customer Technical Solution Consultant Graduate",
-  "location": "Alpharetta, GA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Alpharetta-Georgia-United-States-of-America/Customer-Technical-Solution-Consultant-Graduate_1213040-1",
-  "date_posted": "2026-11-16T01:46:44.871000+00:00",
-  "date_found": "2026-11-26T02:02:34.004000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Hewlett Packard Enterprise",
-  "title": "Customer Technical Solution Consultant Graduate",
-  "location": "Alpharetta, GA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Alpharetta-Georgia-United-States-of-America/Customer-Technical-Solution-Consultant-Graduate_1213040",
-  "date_posted": "2026-11-16T01:46:03.861000+00:00",
-  "date_found": "2026-11-26T02:02:34.004000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Hewlett Packard Enterprise",
-  "title": "Product Planner - Mobile Workstations",
-  "location": "Spring, TX",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Product-Planner--Mobile-Workstations_UNI4486-1",
-  "date_posted": "2026-11-16T00:00:00+00:00",
-  "date_found": "2026-11-28T01:13:03.877000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GlobalFoundries",
-  "title": "Heterogeneous Integrated Photonics Engineer (2027 New College Graduate)",
-  "location": "Malta, NY",
-  "pay": "$85k–$146k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Heterogeneous-Integrated-Photonics-Engineer--2027-New-College-Graduate-_JR-2604442",
-  "date_posted": "2026-11-16T00:00:00+00:00",
-  "date_found": "2026-11-26T00:58:48.811000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GlobalFoundries",
-  "title": "GaN & Compound Semiconductor Device Technology Engineer (2027 New College Graduate)",
-  "location": "Malta, NY",
-  "pay": "$85k–$146k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/GaN---Compound-Semiconductor-Device-Technology-Engineer--2027-New-College-Graduate-_JR-2604443",
-  "date_posted": "2026-11-16T00:00:00+00:00",
-  "date_found": "2026-11-26T00:58:48.811000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Federal Reserve System",
-  "title": "Quantitative Fellow",
-  "location": "11 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088",
-  "date_posted": "2026-11-16T00:00:00+00:00",
-  "date_found": "2026-11-22T16:44:32.653000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -21471,22 +21539,6 @@
   "date_posted": null,
   "date_found": "2026-08-29T00:30:47+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Oak View Group",
-  "title": "Sports Stats Specialist",
-  "location": "Greensboro, NC",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://careers-ovg.icims.com/jobs/34469/job",
-  "date_posted": "2026-08-29T00:27:02+00:00",
-  "date_found": "2026-08-29T00:27:02+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
