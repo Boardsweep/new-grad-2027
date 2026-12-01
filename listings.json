@@ -1,5 +1,37 @@
 [
  {
+  "company": "L3Harris",
+  "title": "Associate, Electrical Engineering (Waco, TX)",
+  "location": "Waco, TX, US, 76705",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.l3harris.com/job/Waco-Associate%2C-Electrical-Engineering-%28Waco%2C-TX%29-TX-76705/1310124100/",
+  "date_posted": "2026-11-29T08:00:00+00:00",
+  "date_found": "2026-11-29T09:06:39.713000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "L3Harris",
+  "title": "Associate, Electrical Engineer",
+  "location": "Waco, TX, US, 76705",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.l3harris.com/job/Waco-Associate%2C-Electrical-Engineer-TX-76705/1416259100/",
+  "date_posted": "2026-11-29T08:00:00+00:00",
+  "date_found": "2026-11-29T09:06:39.713000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "General Dynamics Mission Systems",
   "title": "Electrical Engineer – Entry Level",
   "location": "",
@@ -2074,6 +2106,22 @@
   "url": "https://wyetech.applytojob.com/apply/kWuJmhCcHK",
   "date_posted": "2026-11-24T16:58:26+00:00",
   "date_found": "2026-11-25T23:43:49.131000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amentum",
+  "title": "Electrical Engineer 1",
+  "location": "Englewood, CO",
+  "pay": "$80k–$92k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Englewood/Electrical-Engineer-1_R0176149-1",
+  "date_posted": "2026-11-24T16:53:44.326000+00:00",
+  "date_found": "2026-11-29T16:57:00.481000+00:00",
   "top_company": false,
   "no_sponsorship": true,
   "citizenship_required": false,
@@ -5398,39 +5446,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Amentum",
-  "title": "Cybersecurity Engineer Junior",
-  "location": "Cocoa Beach, FL",
-  "pay": "$70k–$80k/yr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Cocoa-Beach/Cybersecurity-Engineer-Junior_R0175566",
-  "date_posted": "2026-11-19T22:44:03.433000+00:00",
-  "date_found": "2026-11-22T22:45:07.793000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Engineering",
-  "title": "Electrical Engineer: Embedded Software",
-  "location": "West Bend, WI",
-  "pay": "$40.45–$46.52/hr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://www.go-applied.com/careers/openings/?gh_jid=4515468009",
-  "date_posted": "2026-11-19T21:21:03+00:00",
-  "date_found": "2026-11-21T10:43:10.792000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Redarch Solutions",
   "title": "Jr. Software Engineer",
   "location": "Annapolis Junction, MD",
@@ -5505,6 +5520,38 @@
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016885",
   "date_posted": "2026-11-19T15:13:24+00:00",
   "date_found": "2026-11-19T15:47:48.247000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "University of Texas at Austin",
+  "title": "Slate Technical Analyst – Graduate",
+  "location": "UT MAIN CAMPUS",
+  "pay": "$65k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Slate-Technical-Analyst---Graduate_R_00050070",
+  "date_posted": "2026-11-19T09:53:34.672000+00:00",
+  "date_found": "2026-11-29T09:57:00.381000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Equifax",
+  "title": "Software Engineer I",
+  "location": "2 Locations",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://equifax.wd5.myworkdayjobs.com/external/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00179300-1",
+  "date_posted": "2026-11-19T08:43:59.516000+00:00",
+  "date_found": "2026-11-29T08:55:52.320000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -6220,23 +6267,6 @@
   "advanced_degree": false
  },
  {
-  "company": "GrayMatter Robotics",
-  "title": "Forward Deployed Engineer",
-  "location": "Remote in USA",
-  "pay": "$90k–$300k/yr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true",
-  "date_posted": "2026-11-18T00:00:00+00:00",
-  "date_found": "2026-11-22T16:44:32.653000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Kira",
   "title": "Software Engineer (Entry Level)",
   "location": "New York or San Francisco",
@@ -6784,137 +6814,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Revvity",
-  "title": "Associate Product Leader - In Vivo Imaging Reagents",
-  "location": "2 Locations",
-  "pay": null,
-  "tracks": [
-   "product"
-  ],
-  "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Hopkinton/Associate-Product-Leader---In-Vivo-Imaging-Reagents_JR-045987",
-  "date_posted": "2026-11-17T01:48:55.979000+00:00",
-  "date_found": "2026-11-26T02:02:34.004000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "The Home Depot",
-  "title": "Associate Data Scientist - Delivery Data Science",
-  "location": "Atlanta, GA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Delivery-Data-Science_Req198509",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-28T02:12:47.347000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "S&P Global",
-  "title": "Associate – AI Solutions & Enablement",
-  "location": "NYC",
-  "pay": null,
-  "tracks": [
-   "aiml",
-   "software"
-  ],
-  "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Associate--AI-Solutions---Enablement_332349-1",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-28T01:13:03.877000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Booz Allen Hamilton",
-  "title": "ML Engineer",
-  "location": "Washington, DC",
-  "pay": "$55,200–$126k/yr",
-  "tracks": [
-   "aiml",
-   "software"
-  ],
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University--ML-Engineer_R0253519",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-28T01:13:03.877000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Booz Allen Hamilton",
-  "title": "Data Scientist",
-  "location": "Washington, DC",
-  "pay": "$55,200–$126k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University--Data-Scientist_R0253516",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-28T01:13:03.877000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "S&P Global",
-  "title": "Associate AI Solutions & Enablement",
-  "location": "Dallas, TX",
-  "pay": null,
-  "tracks": [
-   "aiml",
-   "software"
-  ],
-  "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Associate--AI-Solutions---Enablement_332351-1",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-28T01:13:03.877000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "M&T Bank",
-  "title": "2027 Technology Development Program - Capacity Management",
-  "location": "Buffalo, NY",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Capacity-Management_R91938",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-26T02:02:34.004000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Analog Devices",
-  "title": "Analog Design Engineer - Summer 2027 Start",
-  "location": "US, AZ, Chandler, East Elliot",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer---Summer-2027-Start_R265973-1",
-  "date_posted": "2026-11-17T00:00:00+00:00",
-  "date_found": "2026-11-26T00:58:48.811000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "DraftKings",
   "title": "Associate Data Engineer",
   "location": "Boston, MA",
@@ -7043,38 +6942,6 @@
   "advanced_degree": false
  },
  {
-  "company": "United Parcel Service",
-  "title": "Aircraft Engineer Level 1",
-  "location": "US - AIR GROUP BUILDING",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://hcmportal.wd5.myworkdayjobs.com/Search/job/US---AIR-GROUP-BUILDING-KYARP/Aircraft-Engineer-Level-1_R26042826",
-  "date_posted": "2026-11-16T16:47:20.218000+00:00",
-  "date_found": "2026-11-26T17:00:35.944000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Cox",
-  "title": "Entry Level Software Engineer - Atlanta, GA",
-  "location": "Atlanta, GA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1",
-  "date_posted": "2026-11-16T15:43:45+00:00",
-  "date_found": "2026-11-27T16:01:38.352000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Unique",
   "title": "Data Scientist - Wealth Graph",
   "location": "NYC",
@@ -7085,6 +6952,22 @@
   "url": "https://unique.careers.hibob.com/jobs/e59dfdc2-da9d-4715-af0c-ed9512885d8d",
   "date_posted": "2026-11-16T13:04:38+00:00",
   "date_found": "2026-11-16T16:01:58.136000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Federal Reserve System",
+  "title": "Quantitative Fellow",
+  "location": "11 locations",
+  "pay": null,
+  "tracks": [
+   "quant"
+  ],
+  "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088",
+  "date_posted": "2026-11-16T00:00:00+00:00",
+  "date_found": "2026-11-22T16:44:32.653000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -8246,22 +8129,6 @@
   "url": "https://ats.rippling.com/eagle-wireless/jobs/ada461d3-5a62-4dcf-bf3f-c561bc264c38",
   "date_posted": "2026-11-10T07:44:18+00:00",
   "date_found": "2026-11-10T07:44:18+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Longshot Space Technologies",
-  "title": "Electrical Engineer 1",
-  "location": "Alameda, CA",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://ats.rippling.com/longshot/jobs/4392677a-3d26-4049-845d-bb7fb04246fd",
-  "date_posted": "2026-11-10T07:36:51+00:00",
-  "date_found": "2026-11-10T07:36:51+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -9437,22 +9304,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Blackhawk Network",
-  "title": "Associate Product Manager - Technology",
-  "location": "Pleasanton, CA",
-  "pay": "$105,300–$136,916/yr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://blackhawknetwork.jibeapply.com/jobs/27263?icims=1",
-  "date_posted": "2026-11-03T19:55:00+00:00",
-  "date_found": "2026-11-04T00:05:45.356000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "SambaNova Systems",
   "title": "Machine Learning Engineer New Grad",
   "location": "2 locations",
@@ -9593,22 +9444,6 @@
   "date_posted": "2026-11-03T00:00:00+00:00",
   "date_found": "2026-11-03T19:52:48.388000+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Blackhawk Network",
-  "title": "Associate Product Manager - Technology",
-  "location": "Pleasanton, CA",
-  "pay": "$105,300–$136,916/yr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://careers-blackhawknetwork.icims.com/jobs/27263/job?mobile=true&needsRedirect=false",
-  "date_posted": "2026-11-03T00:00:00+00:00",
-  "date_found": "2026-11-03T00:00:00+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -14286,22 +14121,6 @@
   "url": "https://careers-rambus.icims.com/jobs/23084/job?mobile=true&needsRedirect=false",
   "date_posted": "2026-10-06T22:12:58+00:00",
   "date_found": "2026-10-06T22:12:58+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "impact.com",
-  "title": "Associate Product Manager - Contracting/Action Processing",
-  "location": "2 locations",
-  "pay": "$85k–$95k/yr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://job-boards.greenhouse.io/impact/jobs/8871230002",
-  "date_posted": "2026-10-06T22:06:42+00:00",
-  "date_found": "2026-10-06T22:53:31.611000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -21544,22 +21363,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Stantec",
-  "title": "Geospatial Analyst",
-  "location": "3 locations",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007357",
-  "date_posted": null,
-  "date_found": "2026-08-28T20:56:26+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "SRI International",
   "title": "Research Engineer - Semiconductor Materials",
   "location": "Princeton, NJ",
@@ -28334,22 +28137,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Citadel",
-  "title": "Sector Data Scientist - Central Team",
-  "location": "NYC",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://www.citadel.com/careers/details/sector-data-scientist-central-team/",
-  "date_posted": null,
-  "date_found": "2026-07-27T22:07:24+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Boyne Resorts",
   "title": "Systems Integration and Test Engineer",
   "location": "Eglin Afb, FL",
@@ -28905,22 +28692,6 @@
   "date_posted": "2026-07-20T00:00:00+00:00",
   "date_found": "2026-07-20T00:00:00+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel",
-  "title": "Machine Learning Researcher – PhD Graduate",
-  "location": "4 locations",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://www.citadel.com/careers/details/machine-learning-researcher-phd-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-18T01:09:13+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -29742,22 +29513,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Citadel",
-  "title": "Quantitative Trader: Equity Quantitative Research – University Graduate",
-  "location": "NYC",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-university-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-07T14:08:42+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Arista Networks",
   "title": "Software Engineer - Network Systems",
   "location": "Nashua, NH",
@@ -29918,22 +29673,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Citadel Securities",
-  "title": "Graduate Software Engineer",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/software-engineer-university-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-06T09:09:54+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Genesis AI",
   "title": "Data Collection Operator",
   "location": "San Carlos, CA",
@@ -29945,70 +29684,6 @@
   "date_posted": "2026-07-06T09:09:13+00:00",
   "date_found": "2026-07-06T09:09:13+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel Securities",
-  "title": "Quantitative Trader – University Graduate",
-  "location": "Miami, FL",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/",
-  "date_posted": null,
-  "date_found": "2026-07-06T06:11:05+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel Securities",
-  "title": "Quantitative Trader – University Graduate",
-  "location": "NYC",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/",
-  "date_posted": null,
-  "date_found": "2026-07-06T06:11:03+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel",
-  "title": "Quantitative Research Analyst University Graduate",
-  "location": "3 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-06T06:09:08+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel",
-  "title": "Software Engineer – University Graduate",
-  "location": "4 locations",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-06T06:08:58+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -30169,54 +29844,6 @@
   "date_posted": "2026-07-01T14:06:35+00:00",
   "date_found": "2026-07-01T14:06:35+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel Securities",
-  "title": "Machine Learning Researcher – PhD Graduate",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/machine-learning-researcher-phd-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-01T06:08:58+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel Securities",
-  "title": "Quantitative Research Engineer",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/quantitative-research-engineer-phd-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-01T06:08:45+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Citadel Securities",
-  "title": "Quantitative Researcher – PhD Graduate",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-graduate-us/",
-  "date_posted": null,
-  "date_found": "2026-07-01T06:08:29+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
