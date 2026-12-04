@@ -2,12 +2,14 @@
 
 # 🎨 Design new grad and entry-level roles
 
-All 16 open design new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/design?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_design), or [get them by email, free](https://boardsweep.io/new-grad/design?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_design).
+All 18 open design new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/design?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_design), or [get them by email, free](https://boardsweep.io/new-grad/design?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_design).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=grvty.com" width="20" height="20" align="absmiddle">&nbsp; **GRVTY** | Junior Scientist - Human Computer Interaction (UX/HCI/HMI) ✨ | Cambridge,&nbsp;MA<br><sub>$90k–&#8288;$110k/yr</sub> | Dec&nbsp;3<br><sub>⚡&nbsp;9m</sub> | <a href="https://job-boards.greenhouse.io/grvty/jobs/4532638009"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=urbn.com" width="20" height="20" align="absmiddle">&nbsp; **URBN** | Free People, Associate Technical Designer ✨ | - | Dec&nbsp;3 | <a href="https://homeoffice-na-urbn.icims.com/jobs/45856/free-people%2c-associate-technical-designer/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=aecom.com" width="20" height="20" align="absmiddle">&nbsp; **AECOM** | Entry-Level Transportation Designer ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;3 | <a href="https://jobs.smartrecruiters.com/AECOM2/744000164928562"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **Ejcu** | Jr Designer L1-2 - Central Engineering, Steam Projects Boiler Team (MECHANICAL) ✨ | New&nbsp;York,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;2 | <a href="https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000548"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=ixl.com" width="20" height="20" align="absmiddle">&nbsp; **IXL&nbsp;Learning** | Associate Digital Designer | San&nbsp;Mateo,&nbsp;CA<br><sub>$72,500–&#8288;$95k/yr</sub> | Dec&nbsp;1 | <a href="https://www.ixl.com/company/jobs?gh_jid=8856961002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
