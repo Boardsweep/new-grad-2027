@@ -1081,6 +1081,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Oracle",
+  "title": "Site Reliability Engineer 1",
+  "location": "Nashville, TN",
+  "pay": "$59,100–$118,200/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615",
+  "date_posted": "2026-12-03T00:00:00+00:00",
+  "date_found": "2026-12-06T05:33:40.578000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Applied Materials",
   "title": "RF Engineer New College Grad - MS/PhD Degree (Santa Clara, CA)",
   "location": "Santa Clara, CA",
@@ -4440,22 +4456,6 @@
   "advanced_degree": false
  },
  {
-  "company": "General Dynamics Mission Systems",
-  "title": "Electrical Engineer – Entry Level",
-  "location": "",
-  "pay": "$77,843–$86,358/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://careers-gdms.icims.com/jobs/85728/electrical-engineer-%e2%80%93-entry-level/job",
-  "date_posted": null,
-  "date_found": "2026-11-29T00:01:46.004000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Rivet Industries",
   "title": "Software Engineer, XR Team (New Grads)",
   "location": "Bellevue, WA",
@@ -4466,22 +4466,6 @@
   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df",
   "date_posted": "2026-11-29T00:00:00+00:00",
   "date_found": "2026-12-01T22:07:26.994000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Genuine Parts Company",
-  "title": "Engineer I",
-  "location": "Anaheim, CA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA-USA/Engineer-I_R26_0000038388",
-  "date_posted": "2026-11-28T05:54:24.807000+00:00",
-  "date_found": "2026-11-29T05:57:00.418000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -4628,22 +4612,6 @@
   "url": "https://job-boards.anz.greenhouse.io/appen/jobs/4010025201",
   "date_posted": "2026-11-26T04:10:29+00:00",
   "date_found": "2026-12-01T11:49:24.105000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Enbridge",
-  "title": "Junior Engineering Technologist – Natural Gas",
-  "location": "Apex, NC",
-  "pay": "$28.50–$32/hr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Apex-NC-USA/Engineering-Technologist-I---Natural-Gas_73000-1",
-  "date_posted": "2026-11-26T01:47:24.289000+00:00",
-  "date_found": "2026-11-29T01:57:00.339000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -4871,55 +4839,6 @@
   "date_posted": "2026-11-25T07:14:47+00:00",
   "date_found": "2026-11-25T07:43:58.986000+00:00",
   "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amentum",
-  "title": "Software Engineer 1",
-  "location": "Hanover, MD",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176224",
-  "date_posted": "2026-11-25T06:54:42.217000+00:00",
-  "date_found": "2026-11-29T06:57:00.284000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Capital Group",
-  "title": "CAMPUS: Technology Support Analyst I (2027)",
-  "location": "New York",
-  "pay": "$80,073–$128,117/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/New-York/CAMPUS--Technology-Support-Analyst-I--2027-_JR7831",
-  "date_posted": "2026-11-25T03:54:16.711000+00:00",
-  "date_found": "2026-11-29T03:55:47.898000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GEHA",
-  "title": "Associate Analytics Engineer",
-  "location": "Missouri-Remote",
-  "pay": "$74,683–$94,479/yr",
-  "tracks": [
-   "software",
-   "aiml"
-  ],
-  "url": "https://geha.wd5.myworkdayjobs.com/GEHACareers/job/Missouri-Remote/Associate-Analytics-Engineer_R-005360",
-  "date_posted": "2026-11-25T03:53:59.872000+00:00",
-  "date_found": "2026-11-29T03:55:47.898000+00:00",
-  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -8145,22 +8064,6 @@
   "date_posted": "2026-11-12T21:47:23.097000+00:00",
   "date_found": "2026-11-14T01:03:04.807000+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Nuro",
-  "title": "Systems Engineering, New Grad 2027",
-  "location": "Mountain View, CA",
-  "pay": "$153k–$176k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://nuro.ai/careersitem?gh_jid=8360415",
-  "date_posted": "2026-11-12T19:34:27+00:00",
-  "date_found": "2026-11-12T19:37:46.375000+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -11885,6 +11788,22 @@
    "software"
   ],
   "url": "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/c0735824-2b3c-46a2-a888-99e7376a9606",
+  "date_posted": "2026-10-27T00:00:00+00:00",
+  "date_found": "2026-10-28T06:58:07.359000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "F7d8749a 72d6 407c Bf98 292ea630c73a",
+  "title": "Engineer I, Software Integration (R6214) - New Grad",
+  "location": "Washington, D.C.",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
   "date_posted": "2026-10-27T00:00:00+00:00",
   "date_found": "2026-10-28T06:58:07.359000+00:00",
   "top_company": false,
@@ -18264,22 +18183,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Kearney and",
-  "title": "Data Analyst",
-  "location": "Alexandria, VA",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://careers.kearneyco.com/jobs/5227?icims=1&lang=en-us",
-  "date_posted": "2026-09-22T20:41:00+00:00",
-  "date_found": "2026-09-22T20:41:00+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Anduril",
   "title": "2027 Early Career Flight Test Engineer",
   "location": "Costa Mesa, CA",
@@ -20974,23 +20877,6 @@
   "url": "https://careers-peraton.icims.com/jobs/170471/job?mobile=true&needsRedirect=false",
   "date_posted": null,
   "date_found": "2026-09-10T22:24:16+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Johns Hopkins Applied Physics Laboratory",
-  "title": "Robotics & Autonomous Systems Engineer - Tailored Autonomous Systems",
-  "location": "Laurel, MD",
-  "pay": "$85k/yr",
-  "tracks": [
-   "hardware",
-   "software"
-  ],
-  "url": "https://careers.jhuapl.edu/jobs/59984?icims=1",
-  "date_posted": null,
-  "date_found": "2026-09-10T22:22:11+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
