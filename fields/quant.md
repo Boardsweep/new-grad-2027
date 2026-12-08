@@ -2,13 +2,16 @@
 
 # 📈 Quant new grad and entry-level roles
 
-All 79 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
+All 82 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=sig.com" width="20" height="20" align="absmiddle">&nbsp; **Susquehanna** | Trading Operations Analyst Graduate: 2027 🔥 ✨ | - | Dec&nbsp;3 | <a href="https://careers-sig.icims.com/jobs/13928/trading-operations-analyst-graduate%3a-2027/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=sig.com" width="20" height="20" align="absmiddle">&nbsp; **Susquehanna** | Graduate Trading System Engineer: 2028 🔥 ✨ | - | Dec&nbsp;6 | <a href="https://careers-sig.icims.com/jobs/15479/graduate-trading-system-engineer%3a-2028/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Graduate Quantitative Strategy Developer: 2028 🔥 ✨ | - | Dec&nbsp;6 | <a href="https://careers-sig.icims.com/jobs/15446/graduate-quantitative-strategy-developer%3a-2028/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Graduate Trading Operations Analyst: 2028 🔥 ✨ | - | Dec&nbsp;6 | <a href="https://careers-sig.icims.com/jobs/15413/graduate-trading-operations-analyst%3a-2028/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Trading Operations Analyst Graduate: 2027 🔥 ✨ | - | Dec&nbsp;3 | <a href="https://careers-sig.icims.com/jobs/13928/trading-operations-analyst-graduate%3a-2027/job"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=morganstanley.com" width="20" height="20" align="absmiddle">&nbsp; **Morgan&nbsp;Stanley** | Quantitative Strategist Associate - ETF Desk | NYC<br><sub>-</sub> | Dec&nbsp;2 | <a href="https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--ETF-Desk-Quantitative-Strategist---New-York-_JR046962"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=dvtrading.co" width="20" height="20" align="absmiddle">&nbsp; **DV&nbsp;Trading** | Junior Trader - Fixed Income | Chicago<br><sub>$80k–&#8288;$120k/yr</sub> | Dec&nbsp;1 | <a href="https://job-boards.greenhouse.io/dvtrading/jobs/4708586005"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Junior Quantitative Trader | Remote<br><sub>-</sub> | Dec&nbsp;1 | <a href="https://job-boards.greenhouse.io/dvtrading/jobs/4725689005"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
