@@ -2,12 +2,13 @@
 
 # 📈 Quant new grad and entry-level roles
 
-All 69 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
+All 70 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=eversana.com" width="20" height="20" align="absmiddle">&nbsp; **Eversana** | Associate Programmatic Trader ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://jobs.smartrecruiters.com/EVERSANA1/744000166991156"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spglobal.com" width="20" height="20" align="absmiddle">&nbsp; **S&amp;P&nbsp;Global** | Research Analyst I ✨ | BR - RIO DE JANEIRO RUA DO PASSEIO 38 40<br><sub>-</sub> | Dec&nbsp;11 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/BR---RIO-DE-JANEIRO-RUA-DO-PASSEIO-38-40/Research-Analyst-I_333162-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=gauntlet.xyz" width="20" height="20" align="absmiddle">&nbsp; **Gauntlet** | Quant Developer (Early Career) | 4&nbsp;locations<br><sub>-</sub> | Dec&nbsp;10 | <a href="https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=trafigura.com" width="20" height="20" align="absmiddle">&nbsp; **Trafigura** | US Trader Opportunity | Houston - Traf Office<br><sub>-</sub> | Dec&nbsp;10 | <a href="https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Houston---Traf-Office/US-Trader-Opportunity_R-019157"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
