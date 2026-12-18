@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,130 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,133 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,7 +10,9 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=tiktok.com" width="20" height="20" align="absmiddle">&nbsp; **TikTok** | Software Engineer Graduate - Ads Delivery 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668662545059023157"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=tiktok.com" width="20" height="20" align="absmiddle">&nbsp; **TikTok** | Backend Software Engineer New Grad - Emerging Products &amp; AI Safety 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$316,800/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7663036952090347829"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Software Engineer New Grad - Business Integrity 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668592494649690421"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| ↳ | Software Engineer Graduate - Ads Delivery 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668662545059023157"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer Graduate - MLOps 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668700671828707589"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668701834807101749"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer New Grad - Ads Signal &amp; Measurement 🔥 | San&nbsp;Jose,&nbsp;CA<br><sub>$128k–&#8288;$256k/yr</sub> | Aug&nbsp;3 | <a href="https://lifeattiktok.com/search/7668724383120804149"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
