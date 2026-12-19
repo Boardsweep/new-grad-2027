@@ -1,5 +1,648 @@
 [
  {
+  "company": "AbbVie",
+  "title": "Automation Engineer (Delta V)",
+  "location": "Worcester",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017546146",
+  "date_posted": "2026-12-18T21:23:15.861000+00:00",
+  "date_found": "2026-12-18T21:26:18.517000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amentum",
+  "title": "Aircraft Electrical Technician I (Fixed Wing)",
+  "location": "Sacramento, CA",
+  "pay": "$53.78/hr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Sacramento/Aircraft-Electrical-Technician-I--Fixed-Wing-_R0178826-1",
+  "date_posted": "2026-12-18T20:03:33.619000+00:00",
+  "date_found": "2026-12-18T20:05:18.472000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Shive Hattery Group",
+  "title": "Electrical Engineer- Early Career",
+  "location": "Chicago, IL",
+  "pay": "$73,500–$85k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728179",
+  "date_posted": "2026-12-18T20:00:42+00:00",
+  "date_found": "2026-12-18T20:54:24.473000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fortinet",
+  "title": "Early Careers: Software Engineer – Cloud Platform (FortiSIEM)",
+  "location": "Santa Clara, CA",
+  "pay": "$110k–$170k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619",
+  "date_posted": null,
+  "date_found": "2026-12-18T19:53:35.309000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Roblox",
+  "title": "Software Engineer, Continuous Integration",
+  "location": "San Mateo, CA",
+  "pay": "$153k–$201k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
+  "date_posted": "2026-12-18T19:52:21+00:00",
+  "date_found": "2026-12-18T19:56:19.904000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "ICON",
+  "title": "Product Test Engineer I",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://job-boards.greenhouse.io/iconcareers/jobs/6301494004",
+  "date_posted": "2026-12-18T19:45:48+00:00",
+  "date_found": "2026-12-18T20:54:24.473000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Cox",
+  "title": "Entry Level Mobile Amazon Trailer Mechanic",
+  "location": "Rochester, NY",
+  "pay": "$13.70–$20.53/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Rochester-NY/Entry-Level-Mobile-Amazon-Trailer-Mechanic_R202686299",
+  "date_posted": "2026-12-18T19:33:29.620000+00:00",
+  "date_found": "2026-12-18T19:35:20.498000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Roblox",
+  "title": "Software Engineer, Authentication",
+  "location": "San Mateo, CA",
+  "pay": "$153k–$201k/yr",
+  "tracks": [
+   "software",
+   "security"
+  ],
+  "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704",
+  "date_posted": "2026-12-18T19:29:19+00:00",
+  "date_found": "2026-12-18T19:32:20.522000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Dell Technologies",
+  "title": "Applied Data Scientist - User Insights",
+  "location": "Austin, TX",
+  "pay": "$126k/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
+  "date_posted": "2026-12-18T19:23:03+00:00",
+  "date_found": "2026-12-18T19:53:35.309000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Keyfactor",
+  "title": "Associate PKI Operations Engineer",
+  "location": "Cleveland, OH",
+  "pay": null,
+  "tracks": [
+   "security"
+  ],
+  "url": "https://job-boards.greenhouse.io/keyfactorinc/jobs/6294567004",
+  "date_posted": "2026-12-18T19:11:43+00:00",
+  "date_found": "2026-12-18T19:53:35.309000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Siemens",
+  "title": "Application Engineer - Protection and Automation Proposals (Early Career)",
+  "location": "",
+  "pay": "$71k–$86,292/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://siemens.avature.net/externaljobs/JobDetail/533587",
+  "date_posted": null,
+  "date_found": "2026-12-18T18:54:20.416000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Olsson",
+  "title": "Associate Electrical Engineer-Federal Engineering & Design",
+  "location": "Remote",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://job-boards.greenhouse.io/olsson/jobs/5515330008",
+  "date_posted": "2026-12-18T18:49:17+00:00",
+  "date_found": "2026-12-18T19:53:35.309000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Boeing",
+  "title": "Associate Systems Engineer – GVHMS",
+  "location": "2 Locations",
+  "pay": "$91,800–$124,200/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Hazelwood-MO/Associate-Systems-Engineer---GVHMS_JR2026530566",
+  "date_posted": "2026-12-18T18:48:14.144000+00:00",
+  "date_found": "2026-12-18T18:50:21.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Daimler Truck",
+  "title": "Junior Full Stack Developer / BSA - CHEC",
+  "location": "Fort Mill, SC US",
+  "pay": "$95k–$121k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129",
+  "date_posted": "2026-12-18T18:43:45.993000+00:00",
+  "date_found": "2026-12-18T18:55:19.182000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Daimler Truck",
+  "title": "Junior Full Stack Developer / BSA - CHEC",
+  "location": "Fort Mill, SC US",
+  "pay": "$95k–$121k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1",
+  "date_posted": "2026-12-18T18:43:45.154000+00:00",
+  "date_found": "2026-12-18T18:55:19.182000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Alarm.com",
+  "title": "Device Engineer I",
+  "location": "Tysons, VA",
+  "pay": "$80k–$100k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8967389002",
+  "date_posted": "2026-12-18T18:42:54+00:00",
+  "date_found": "2026-12-18T18:47:22.874000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eaton",
+  "title": "Associate Electrical Engineer",
+  "location": "Greenwood, SC",
+  "pay": "$71k–$105k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://eaton.eightfold.ai/careers/job/687240960493",
+  "date_posted": "2026-12-18T18:17:48+00:00",
+  "date_found": "2026-12-18T19:11:19.291000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Base-2 Solutions",
+  "title": "Junior Software Engineer",
+  "location": "Annapolis Junction, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5802",
+  "date_posted": null,
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Client First Technologies",
+  "title": "Full Stack Developer - Junior",
+  "location": "USA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743071",
+  "date_posted": "2026-12-18T17:50:16.752163+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Anthropic",
+  "title": "Associate Applied AI, Rotational Program",
+  "location": "San Francisco, CA",
+  "pay": "$190k/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+  "date_posted": "2026-12-18T17:47:41+00:00",
+  "date_found": "2026-12-18T17:50:20.606000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Esri",
+  "title": "DevSecOps Engineer I",
+  "location": "Redlands, CA",
+  "pay": "$79k–$133k/yr",
+  "tracks": [
+   "software",
+   "security"
+  ],
+  "url": "https://www.esri.com/careers/5316256007?gh_jid=5316256007",
+  "date_posted": "2026-12-18T17:30:31+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Aurora Operations",
+  "title": "Systems Test Engineer I",
+  "location": "Pittsburgh, PA",
+  "pay": "$98k–$146k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f",
+  "date_posted": "2026-12-18T17:28:45.393000+00:00",
+  "date_found": "2026-12-18T17:32:20.402000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Esri",
+  "title": "Spatial Data Engineer I",
+  "location": "Redlands, CA",
+  "pay": "$70k–$109k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.esri.com/careers/5330537007?gh_jid=5330537007",
+  "date_posted": "2026-12-18T17:26:19+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amentum",
+  "title": "Junior Systems Engineer",
+  "location": "Dahlgren, VA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-Systems-Engineer_R0178915",
+  "date_posted": "2026-12-18T16:39:33.242000+00:00",
+  "date_found": "2026-12-18T16:41:18.766000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CoreWeave",
+  "title": "Associate AI Operations Engineer",
+  "location": "Sunnyvale, CA",
+  "pay": "$83k–$110k/yr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006",
+  "date_posted": "2026-12-18T16:38:01+00:00",
+  "date_found": "2026-12-18T16:41:18.766000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Relativity Space",
+  "title": "Avionics Test Automation Engineer I",
+  "location": "Long Beach, CA",
+  "pay": "$106k–$160k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://boards.greenhouse.io/relativity/jobs/8991945002?gh_jid=8991945002",
+  "date_posted": "2026-12-18T16:24:22+00:00",
+  "date_found": "2026-12-18T16:29:18.297000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Olsson",
+  "title": "Associate Engineer - Data Center",
+  "location": "Fort Worth, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/olsson/jobs/5515094008",
+  "date_posted": "2026-12-18T16:15:02+00:00",
+  "date_found": "2026-12-18T16:54:27.725000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ralliant",
+  "title": "Associate Hardware Technician",
+  "location": "Beaverton, OR",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11404",
+  "date_posted": "2026-12-18T15:53:06+00:00",
+  "date_found": "2026-12-18T16:54:27.725000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fortegra",
+  "title": "Junior Data Analyst",
+  "location": "Jacksonville, FL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b",
+  "date_posted": "2026-12-18T15:41:35.243000+00:00",
+  "date_found": "2026-12-18T20:54:24.473000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Endurance",
+  "title": "Underwriting Trainee, Cyber/E&O",
+  "location": "San Francisco, CA",
+  "pay": "$70k–$77,500/yr",
+  "tracks": [
+   "security"
+  ],
+  "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/San-Francisco-California/Underwriting-Trainee--Cyber-E-O_R4829",
+  "date_posted": "2026-12-18T15:41:02.618000+00:00",
+  "date_found": "2026-12-18T15:55:31.096000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Omnicom Group",
+  "title": "Junior Motion Designer",
+  "location": "New York, NY",
+  "pay": null,
+  "tracks": [
+   "design"
+  ],
+  "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Junior-Motion-Designer_R18162",
+  "date_posted": "2026-12-18T15:27:25.649000+00:00",
+  "date_found": "2026-12-18T15:29:17.730000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Rocket Lab",
+  "title": "Test Engineer I",
+  "location": "Middle River, MD",
+  "pay": "$110k–$116k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238645003",
+  "date_posted": "2026-12-18T14:57:21+00:00",
+  "date_found": "2026-12-18T15:02:21.866000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Formlabs",
+  "title": "Manufacturing Engineer",
+  "location": "Somerville, MA",
+  "pay": "$92k–$140k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801",
+  "date_posted": "2026-12-18T14:57:09+00:00",
+  "date_found": "2026-12-18T14:59:18.466000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Micron Technology",
+  "title": "New College Grad - Equipment Engineer",
+  "location": "Manassas, VA -  Fab 6",
+  "pay": "$74k–$145k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Equipment-Engineer_JR119830",
+  "date_posted": "2026-12-18T14:41:31.932000+00:00",
+  "date_found": "2026-12-18T14:55:19.231000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "RTX",
+  "title": "Data Management Analyst I (Onsite)",
+  "location": "Tucson, AZ",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-808--1151-E-Hermans-Rd--BLDG-808/Data-Management-Analyst-I_01895387",
+  "date_posted": "2026-12-18T14:40:46.884000+00:00",
+  "date_found": "2026-12-18T14:55:19.231000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Mobility",
+  "title": "Associate Data Analyst",
+  "location": "Reston, VA",
+  "pay": "$50,500–$80k/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://mobility.wd503.myworkdayjobs.com/Mobility/job/Reston-VA/Associate-Data-Analyst_787",
+  "date_posted": "2026-12-18T14:40:38.929000+00:00",
+  "date_found": "2026-12-18T14:55:19.231000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Harvard University",
+  "title": "Strategic Analytics Fellow",
+  "location": "Cambridge, MA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636",
+  "date_posted": "2026-12-18T14:39:13+00:00",
+  "date_found": "2026-12-18T16:54:27.725000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AECOM",
+  "title": "Entry-Level Electrical Engineering",
+  "location": "Chelmsford",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000167898869",
+  "date_posted": "2026-12-18T14:27:33.812000+00:00",
+  "date_found": "2026-12-18T14:32:19.893000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Cleveland Clinic",
+  "title": "Systems Analyst I",
+  "location": "Remote Location",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Systems-Analyst-I_361353",
+  "date_posted": "2026-12-18T13:53:22.733000+00:00",
+  "date_found": "2026-12-18T13:55:30.118000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Research Scientist, Optics and Photonics - PhD New College Grad 2027",
+  "location": "US, CA, Santa Clara",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1",
+  "date_posted": "2026-12-18T13:12:13.616000+00:00",
+  "date_found": "2026-12-18T13:14:19.657000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": true
+ },
+ {
   "company": "Thomson Reuters",
   "title": "100198 - Software Engineer I TR6",
   "location": "",
@@ -238,6 +881,184 @@
   "date_found": "2026-12-18T00:54:21.748000+00:00",
   "top_company": false,
   "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fifth Third Bank",
+  "title": "Digital Product Owner Associate",
+  "location": "Cincinnati, OH",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T20:54:24.473000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Data Engineer I, Advertising Demand Enablement & Product Ops (DEPO)",
+  "location": "New York, NY",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T20:41:19.038000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Inferact",
+  "title": "Member of Technical Staff - Post-Training Infrastructure",
+  "location": "2 locations",
+  "pay": "$200k–$400k/yr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T19:53:35.309000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Icfcjb",
+  "title": "Engineering Technician I",
+  "location": "Minneapolis, MN",
+  "pay": "$60k–$75k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131661",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T19:05:19.693000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "HDPC",
+  "title": "Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas",
+  "location": "Dallas, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170575",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T18:20:19.376000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "HDPC",
+  "title": "Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas",
+  "location": "Dallas, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/170575",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T18:20:19.376000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Mastercard",
+  "title": "Software Engineer I",
+  "location": "O'Fallon, MO",
+  "pay": "$72k–$115k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T16:55:16.432000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Scotiabank",
+  "title": "Associate AI Engineer",
+  "location": "Dallas, TX",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T16:54:27.725000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Montenson",
+  "title": "Systems Analyst I - ServiceNow",
+  "location": "Minneapolis, MN",
+  "pay": "$79,300–$119,100/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24912",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T15:53:56.164000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "BNY",
+  "title": "Associate, Full-Stack Engineer",
+  "location": "Jersey City, NJ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T13:32:19.081000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Trafigura",
+  "title": "Associate Forward Deployed Engineer - Houston",
+  "location": "Houston - Traf Office",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+  "date_posted": "2026-12-18T00:00:00+00:00",
+  "date_found": "2026-12-18T12:35:18.551000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -770,6 +1591,71 @@
   "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/QA-Technician-1_JR101634",
   "date_posted": "2026-12-17T17:52:16.694000+00:00",
   "date_found": "2026-12-17T17:55:16.921000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "SBA Communications",
+  "title": "Cloud Engineer I",
+  "location": "Boca Raton, FL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://sbasite.wd5.myworkdayjobs.com/en-US/sba_communications_careers/job/Boca-Raton-FL-Corporate-Office/Cloud-Engineer-I_JR102701",
+  "date_posted": "2026-12-17T17:50:16.752163+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Software Engineer Associate- Early Career",
+  "location": "Owego, NY",
+  "pay": "$67k–$124,400/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478597866",
+  "date_posted": "2026-12-17T17:50:16.752163+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Thomson Reuters",
+  "title": "Software Engineer I",
+  "location": "Eagan, MN",
+  "pay": "$76,200–$141,400/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/private_external_career_site/job/United-States-of-America-Eagan-Minnesota/Software-Engineer-I_JREQ206679",
+  "date_posted": "2026-12-17T17:50:16.752163+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Morningstar",
+  "title": "AI Associate Software Engineer (Central Tech AI) - Partner Link",
+  "location": "Chicago, IL",
+  "pay": "$92,143/yr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://morningstar.wd5.myworkdayjobs.com/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109",
+  "date_posted": "2026-12-17T17:50:16.752163+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -1500,6 +2386,23 @@
   "advanced_degree": false
  },
  {
+  "company": "Nabors",
+  "title": "ACE - Software Developer (IT AI Center of Excellence)",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1002085",
+  "date_posted": "2026-12-17T01:19:02+00:00",
+  "date_found": "2026-12-18T17:50:16.752163+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Oddball",
   "title": "Front End Accessibility Engineer",
   "location": "Remote in USA",
@@ -2204,6 +3107,22 @@
   "date_found": "2026-12-16T22:50:01.612000+00:00",
   "top_company": false,
   "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Protective Life",
+  "title": "Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance",
+  "location": "New York Metropolitan Area",
+  "pay": "$70k–$110k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0",
+  "date_posted": "2026-12-16T21:53:18.813000+00:00",
+  "date_found": "2026-12-18T13:53:37.648000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -6643,6 +7562,22 @@
   "advanced_degree": false
  },
  {
+  "company": "American Fidelity",
+  "title": "Product Strategy Analyst I",
+  "location": "Oklahoma City, OK",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://americanfidelity.wd5.myworkdayjobs.com/External/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178",
+  "date_posted": "2026-12-14T14:42:40.847000+00:00",
+  "date_found": "2026-12-18T14:55:19.231000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "CityAndCountyOfSanFrancisco1",
   "title": "Technology Analyst/Designer (1052) - ITS SFPUC - (167859)",
   "location": "San Francisco",
@@ -7724,54 +8659,6 @@
   "advanced_degree": false
  },
  {
-  "company": "DigitalOcean",
-  "title": "Associate Cloud Support Engineer",
-  "location": "Austin",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046",
-  "date_posted": "2026-12-11T21:24:57+00:00",
-  "date_found": "2026-12-11T21:25:14.786000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DigitalOcean",
-  "title": "Associate Cloud Support Engineer",
-  "location": "San Francisco",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045",
-  "date_posted": "2026-12-11T21:24:29+00:00",
-  "date_found": "2026-12-11T21:25:14.786000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Apex Technology",
-  "title": "Mechanical Engineer, Sensors (Early)",
-  "location": "Los Angeles",
-  "pay": "$90k–$120k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/apex-technology-inc/dc0a4c37-6b64-4262-9936-3561410225ae",
-  "date_posted": "2026-12-11T21:01:01.811000+00:00",
-  "date_found": "2026-12-11T21:04:50.785000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Stoke Space",
   "title": "Hardware Integration Engineer",
   "location": "Kent, WA",
@@ -7784,54 +8671,6 @@
   "date_found": "2026-12-11T21:01:42.061000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Oshkosh Corporation",
-  "title": "Design Engineer I",
-  "location": "New Hudson, MI",
-  "pay": "$64,500–$103,500/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678",
-  "date_posted": "2026-12-11T20:45:23.374000+00:00",
-  "date_found": "2026-12-11T20:55:25.056000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Symbotic",
-  "title": "New Grad- Field Services Engineer",
-  "location": "USA Remote & Travel",
-  "pay": "$79,500–$116,600/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762",
-  "date_posted": "2026-12-11T20:40:25.474000+00:00",
-  "date_found": "2026-12-11T20:55:25.056000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Nomad GCS",
-  "title": "Electrical Engineer I",
-  "location": "Libby, MT",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://nomadgcs.bamboohr.com/careers/271",
-  "date_posted": null,
-  "date_found": "2026-12-11T20:16:51.303000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -7868,38 +8707,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Boeing",
-  "title": "Associate Real Time Software Engineer",
-  "location": "USA - Berkeley, MO",
-  "pay": "$99,450–$134,550/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281",
-  "date_posted": "2026-12-11T19:41:50.699000+00:00",
-  "date_found": "2026-12-11T19:43:20.738000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Carnegie Mellon University",
-  "title": "Associate Software Architect",
-  "location": "Pittsburgh, PA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Software-Architect_2025452-1",
-  "date_posted": "2026-12-11T19:40:31.272000+00:00",
-  "date_found": "2026-12-11T19:55:04.209000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Microsoft",
   "title": "Software Engineer - CTJ - TS/SCI",
   "location": "2 locations",
@@ -7927,23 +8734,6 @@
   "date_posted": "2026-12-11T19:35:21.980000+00:00",
   "date_found": "2026-12-11T21:37:30.666000+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Roblox",
-  "title": "Software Engineer, Identity and Access Management",
-  "location": "San Mateo, CA",
-  "pay": "$153k–$201k/yr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
-  "date_posted": "2026-12-11T19:34:51+00:00",
-  "date_found": "2026-12-11T19:37:37.790000+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -8015,38 +8805,6 @@
  },
  {
   "company": "DMC Engineering",
-  "title": "Entry Level Software Engineer (Missouri S&T Spring 2027)",
-  "location": "2 locations",
-  "pay": "$88k–$98k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008",
-  "date_posted": "2026-12-11T19:16:35+00:00",
-  "date_found": "2026-12-11T19:19:32.954000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DMC Engineering",
-  "title": "Entry Level Software Engineer (WashU Spring 2027)",
-  "location": "2 locations",
-  "pay": "$88k–$98k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008",
-  "date_posted": "2026-12-11T19:14:23+00:00",
-  "date_found": "2026-12-11T19:16:49.994000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DMC Engineering",
   "title": "Entry Level Software Engineer (UIUC Spring 2027)",
   "location": "2 locations",
   "pay": "$88k–$98k/yr",
@@ -8062,22 +8820,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Carvana",
-  "title": "Security Associate - 2nd Shift",
-  "location": "San Diego",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://www.carvana.com/careers/apply?gh_jid=8477256",
-  "date_posted": "2026-12-11T19:03:06+00:00",
-  "date_found": "2026-12-11T19:04:49.178000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "DMC Engineering",
   "title": "Entry Level Software Engineer (NC State Spring 2027)",
   "location": "2 locations",
@@ -8088,39 +8830,6 @@
   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
   "date_posted": "2026-12-11T18:51:54+00:00",
   "date_found": "2026-12-11T18:52:50.906000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "ITW",
-  "title": "Jr. Graphic Designer",
-  "location": "2 Locations",
-  "pay": "$65k–$70k/yr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://itw.wd5.myworkdayjobs.com/external/job/Tucker---30084/Jr-Graphic-Designer_JR11634",
-  "date_posted": "2026-12-11T18:47:16.737000+00:00",
-  "date_found": "2026-12-11T18:54:40.248000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Deloitte",
-  "title": "Applied AI Engineer I",
-  "location": "",
-  "pay": "$85,500–$142,600/yr",
-  "tracks": [
-   "software",
-   "aiml"
-  ],
-  "url": "https://apply.deloitte.com/careers/JobDetail/367407",
-  "date_posted": null,
-  "date_found": "2026-12-11T18:46:56.559000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -8143,38 +8852,6 @@
   "advanced_degree": false
  },
  {
-  "company": "DMC Engineering",
-  "title": "Entry Level Electrical Design Engineer (WashU Spring 2027)",
-  "location": "2 locations",
-  "pay": "$88k–$98k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508977008",
-  "date_posted": "2026-12-11T18:29:05+00:00",
-  "date_found": "2026-12-11T18:31:45.902000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DMC Engineering",
-  "title": "Entry Level Electrical Design Engineer (UIUC 2027)",
-  "location": "2 locations",
-  "pay": "$88k–$98k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508972008",
-  "date_posted": "2026-12-11T18:24:57+00:00",
-  "date_found": "2026-12-11T18:25:30.444000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Auld & White Constructors",
   "title": "Software Developer",
   "location": "Jacksonville, FL",
@@ -8187,231 +8864,6 @@
   "date_found": "2026-12-13T04:50:11.749437+00:00",
   "top_company": false,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Unum",
-  "title": "Software Engineer I",
-  "location": "4 Locations",
-  "pay": "$60,500–$123,400/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://unum.wd1.myworkdayjobs.com/External/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662",
-  "date_posted": "2026-12-11T17:18:32.553000+00:00",
-  "date_found": "2026-12-11T17:19:05.402000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DXC Technology",
-  "title": "Analyst I Infrastructure Services",
-  "location": "Suwanee, GA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---GA---SUWANEE/Analyst-I-Infrastructure-Services_51595678",
-  "date_posted": "2026-12-11T17:18:24.261000+00:00",
-  "date_found": "2026-12-11T17:19:05.402000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jobs for Humanity",
-  "title": "Remote Data Analyst",
-  "location": "California City",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480",
-  "date_posted": "2026-12-11T17:16:02.003000+00:00",
-  "date_found": "2026-12-11T17:19:05.402000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Tyler Technologies",
-  "title": "Associate Software Support Specialist",
-  "location": "Falmouth, ME",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.jobvite.com/tylertech/job/oCC9BfwI",
-  "date_posted": null,
-  "date_found": "2026-12-11T17:13:32.114000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Tyler Technologies",
-  "title": "Part-time Associate Software Support Specialist",
-  "location": "Falmouth, ME",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.jobvite.com/tylertech/job/oBP8AfwS",
-  "date_posted": null,
-  "date_found": "2026-12-11T17:13:32.114000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Bass Pro Shops",
-  "title": "Jr Graphic Designer",
-  "location": "Springfield, MO",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Jr-Graphic-Designer_R273767",
-  "date_posted": "2026-12-11T16:43:04.858000+00:00",
-  "date_found": "2026-12-11T16:55:21.113000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "CACI",
-  "title": "Junior Software Engineer - Cybersecurity R&D",
-  "location": "Florham Park, NJ",
-  "pay": "$79,400–$162,700/yr",
-  "tracks": [
-   "software",
-   "security"
-  ],
-  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944",
-  "date_posted": "2026-12-11T16:41:48.341000+00:00",
-  "date_found": "2026-12-11T16:55:21.113000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Boeing",
-  "title": "Associate Software Test Engineer",
-  "location": "USA - Kent, WA",
-  "pay": "$90,950–$123,050/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709",
-  "date_posted": "2026-12-11T16:41:43.960000+00:00",
-  "date_found": "2026-12-11T16:43:40.391000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "GlobalFoundries",
-  "title": "Quantum Device Modeling Engineer (2027 New College Graduate)",
-  "location": "OFFSITE - USA - Illinois",
-  "pay": "$58,400–$100,800/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/OFFSITE---USA---Illinois/Principal-Eng-Device-Engineering_JR-2604444",
-  "date_posted": "2026-12-11T16:40:50.818000+00:00",
-  "date_found": "2026-12-11T16:55:21.113000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Comcast",
-  "title": "Software Engineer 1",
-  "location": "Chicago,, IL",
-  "pay": "$80,184.91–$120,277.36/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer-1_R450501",
-  "date_posted": "2026-12-11T16:40:32.901000+00:00",
-  "date_found": "2026-12-11T16:55:21.113000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Carvana",
-  "title": "Security Guard - Full time - ADESA Franklin",
-  "location": "Franklin, OH",
-  "pay": "$18–$19/hr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://www.carvana.com/careers/apply?gh_jid=8476829",
-  "date_posted": "2026-12-11T16:30:00+00:00",
-  "date_found": "2026-12-11T16:31:52.758000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Carvana",
-  "title": "Associate, Field Security - 2nd Shift - Chandler, AZ",
-  "location": "Chandler, AZ",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://www.carvana.com/careers/apply?gh_jid=8476686",
-  "date_posted": "2026-12-11T16:12:32+00:00",
-  "date_found": "2026-12-11T16:13:25.441000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amentum",
-  "title": "Early Career Controls and Instrumentation Engineer",
-  "location": "Detroit, MI",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MI-Detroit/Early-Career-Controls-and-Instrumentation-Engineer_R0177991-1",
-  "date_posted": "2026-12-11T16:03:30.915000+00:00",
-  "date_found": "2026-12-11T16:04:51.152000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amentum",
-  "title": "Early Career Controls and Instrumentation Engineer",
-  "location": "2 Locations",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Early-Career-Controls-and-Instrumentation-Engineer_R0177990",
-  "date_posted": "2026-12-11T16:03:30.915000+00:00",
-  "date_found": "2026-12-11T16:04:51.152000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -8449,38 +8901,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Carvana",
-  "title": "Security Guard - ADESA Lenoir City",
-  "location": "Lenoir City, TN",
-  "pay": "$15–$16/hr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://www.carvana.com/careers/apply?gh_jid=8476564",
-  "date_posted": "2026-12-11T15:42:06+00:00",
-  "date_found": "2026-12-11T15:43:27.122000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Leidos",
-  "title": "Network Engineer I",
-  "location": "Shiloh, IL",
-  "pay": "$52,200–$94k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Shiloh-IL/Network-Engineer-I_R-00199050",
-  "date_posted": "2026-12-11T15:41:12.180000+00:00",
-  "date_found": "2026-12-11T15:49:50.566000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Zotec Partners",
   "title": "Software Engineer I",
   "location": "Carmel, IN",
@@ -8491,102 +8911,6 @@
   "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm",
   "date_posted": "2026-12-11T15:25:03+00:00",
   "date_found": "2026-12-11T15:28:48.914000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jobs for Humanity",
-  "title": "Analytics Engineer",
-  "location": "Dallas",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000166679027",
-  "date_posted": "2026-12-11T15:20:20.171000+00:00",
-  "date_found": "2026-12-11T15:22:48.759000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "McWane",
-  "title": "Kennedy Valve-Product Design Engineer",
-  "location": "Elmira",
-  "pay": "$80,480–$99,416/yr",
-  "tracks": [
-   "design"
-  ],
-  "url": "https://jobs.smartrecruiters.com/McWaneInc/3743990017395656",
-  "date_posted": "2026-12-11T15:19:28.630000+00:00",
-  "date_found": "2026-12-11T15:22:48.759000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Roush",
-  "title": "Electrical Technician I",
-  "location": "Allen Park, MI",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://roush.applytojob.com/apply/0jDzTbxWsp",
-  "date_posted": "2026-12-11T15:05:59+00:00",
-  "date_found": "2026-12-11T15:13:43.985000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Systems Technology Research",
-  "title": "Associate RF Hardware Engineer",
-  "location": "Woburn, MA",
-  "pay": "$91k–$125k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006",
-  "date_posted": "2026-12-11T15:03:52+00:00",
-  "date_found": "2026-12-11T15:04:50.439000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Susquehanna",
-  "title": "Associate Linux Windows Engineer | Platform Services | Experienced Hire",
-  "location": "",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://careers-sig.icims.com/jobs/15710/associate-linux-windows-engineer-%7c-platform-services-%7c-experienced-hire/job",
-  "date_posted": null,
-  "date_found": "2026-12-11T15:02:08.833000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Jobs for Humanity",
-  "title": "Data Analyst",
-  "location": "Columbus",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000166668720",
-  "date_posted": "2026-12-11T14:28:16.593000+00:00",
-  "date_found": "2026-12-11T14:31:27.458000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -8915,73 +9239,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Fortive",
-  "title": "Associate Software Engineer",
-  "location": "Austin, TX",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11390",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T20:58:49.332000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "HDox",
-  "title": "Technology Associate",
-  "location": "Secaucus, NJ",
-  "pay": null,
-  "tracks": [
-   "software",
-   "product",
-   "design",
-   "security"
-  ],
-  "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73094",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T20:07:54.958000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Micron Technology",
-  "title": "New College Grad - ASIC Gen-AI Data Scientist",
-  "location": "3 locations",
-  "pay": "$106k–$208k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://micron.eightfold.ai/careers/job/46029047",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T19:31:37.769000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "WSP",
-  "title": "Early Career Electrical Engineer",
-  "location": "New York, NY",
-  "pay": "$72,700–$85k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101071",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T17:13:32.114000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Manulife Financial",
   "title": "Graduate Recruitment Opportunities (GRO) - Technology",
   "location": "Boston, MA",
@@ -8992,54 +9249,6 @@
   "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Boston-Massachusetts/Graduate-Recruitment-Opportunities--GRO----Technology_JR26120251",
   "date_posted": "2026-12-11T00:00:00+00:00",
   "date_found": "2026-12-11T16:46:49.664000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Entrust",
-  "title": "Software Developer I",
-  "location": "Shakopee, MN",
-  "pay": "$74,255–$108,908/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T15:48:18.332000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NextEra Energy",
-  "title": "Applied Scientist I",
-  "location": "St. Paul, MN",
-  "pay": "$96k–$144k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.nexteraenergy.com/job/St_-Paul-Applied-Scientist-I-MN-55107/1457919000/",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T15:48:18.332000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Faith Technologies",
-  "title": "Data Solutions Analyst I",
-  "location": "Menasha, WI",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289",
-  "date_posted": "2026-12-11T00:00:00+00:00",
-  "date_found": "2026-12-11T14:55:11.625000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -9206,6 +9415,22 @@
   "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
   "date_posted": "2026-12-10T15:14:31+00:00",
   "date_found": "2026-12-11T00:47:21.350000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Advanced Energy Industries",
+  "title": "Electronic Engineer I",
+  "location": "Redwood City, CA",
+  "pay": "$85k–$115k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.advanced-energy.com/job/Redwood-City-Electronic-Engineer-I-CA-94063/1432607100/",
+  "date_posted": "2026-12-10T08:00:00+00:00",
+  "date_found": "2026-12-18T15:11:18.536000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -9937,22 +10162,6 @@
   "advanced_degree": false
  },
  {
-  "company": "DHI Group",
-  "title": "Associate Software Engineer",
-  "location": "3 locations",
-  "pay": "$80k–$110k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
-  "date_posted": "2026-12-07T23:44:25+00:00",
-  "date_found": "2026-12-08T03:43:57.028000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "GetBuilt",
   "title": "Software Engineer I - Internal Tooling",
   "location": "Nashville, TN",
@@ -10082,22 +10291,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Spear AI",
-  "title": "Jr. Technician",
-  "location": "2 locations",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/spear-ai/1fd4f649-e61a-4207-b8f7-086698f5b76b",
-  "date_posted": "2026-12-07T00:00:00+00:00",
-  "date_found": "2026-12-08T00:43:52.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Armstrong World Industries",
   "title": "Junior Data Analyst Job",
   "location": "Lancaster, PA",
@@ -10106,22 +10299,6 @@
    "aiml"
   ],
   "url": "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/",
-  "date_posted": "2026-12-07T00:00:00+00:00",
-  "date_found": "2026-12-08T00:43:52.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Machina Cognita Technologies",
-  "title": "Junior Software Engineer",
-  "location": "Lafayette, IN",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true",
   "date_posted": "2026-12-07T00:00:00+00:00",
   "date_found": "2026-12-08T00:43:52.249000+00:00",
   "top_company": false,
@@ -10188,54 +10365,6 @@
   "url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
   "date_posted": "2026-12-07T00:00:00+00:00",
   "date_found": "2026-12-08T00:43:52.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Machina Cognita Technologies",
-  "title": "Junior Software Engineer",
-  "location": "Carlsbad, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true",
-  "date_posted": "2026-12-07T00:00:00+00:00",
-  "date_found": "2026-12-08T00:43:52.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Machina Cognita Technologies",
-  "title": "Junior Machine Learning Engineer",
-  "location": "Carlsbad, CA",
-  "pay": "$90k–$120k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true",
-  "date_posted": "2026-12-07T00:00:00+00:00",
-  "date_found": "2026-12-08T00:43:52.249000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Machina Cognita",
-  "title": "Junior Software Engineer",
-  "location": "Northern Virginia",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24",
-  "date_posted": "2026-12-07T00:00:00+00:00",
-  "date_found": "2026-12-08T00:00:54.985000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -11959,22 +12088,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Vestwell",
-  "title": "Associate Software Engineer",
-  "location": "4 locations",
-  "pay": "$95k–$110k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-  "date_posted": "2026-11-25T19:13:40+00:00",
-  "date_found": "2026-11-25T23:43:49.131000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Wellhealthtechnologiescorp",
   "title": "Junior Software Developer",
   "location": "Remote",
@@ -12259,22 +12372,6 @@
   "url": "https://peraton.jibeapply.com/jobs/177377",
   "date_posted": "2026-11-24T14:43:00+00:00",
   "date_found": "2026-11-24T16:44:18.015000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DV Trading",
-  "title": "Junior Trading Operations Analyst",
-  "location": "Chicago",
-  "pay": "$80k–$100k/yr",
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4758258005",
-  "date_posted": "2026-11-24T14:37:16+00:00",
-  "date_found": "2026-11-24T14:44:36.316000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -13491,22 +13588,6 @@
   "advanced_degree": false
  },
  {
-  "company": "LG Electronics",
-  "title": "Development Engineer HW",
-  "location": "Troy, MI",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/lgelectronics/jobs/5487006008",
-  "date_posted": "2026-11-18T20:57:24+00:00",
-  "date_found": "2026-11-18T23:44:37.741000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Garmin",
   "title": "Test Software Engineer 1 - Aviation",
   "location": "Olathe, KS",
@@ -14194,22 +14275,6 @@
   "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe",
   "date_posted": "2026-11-16T19:43:43.132000+00:00",
   "date_found": "2026-11-16T19:51:52.545000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "PsiQuantum",
-  "title": "Photonics Test and Characterization Engineer",
-  "location": "Milpitas, CA",
-  "pay": "$139,800–$164,300/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://www.psiquantum.com/apply?gh_jid=8205589003",
-  "date_posted": "2026-11-16T17:28:59+00:00",
-  "date_found": "2026-11-16T23:57:22.667000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -16953,22 +17018,6 @@
   ],
   "url": "https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa",
   "date_posted": "2026-10-29T22:50:09+00:00",
-  "date_found": "2026-10-29T23:59:48.855000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Cupertino, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://amazon.jobs/en/jobs/10592066/software-development-engineer",
-  "date_posted": "2026-10-29T22:49:55+00:00",
   "date_found": "2026-10-29T23:59:48.855000+00:00",
   "top_company": true,
   "no_sponsorship": false,
