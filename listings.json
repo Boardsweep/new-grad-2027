@@ -1,5 +1,21 @@
 [
  {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program",
+  "location": "San Diego, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10633694/apply",
+  "date_posted": "2026-12-19T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "City of New York",
   "title": "Data Analyst - Data Analytics and Reporting",
   "location": "New York",
@@ -298,6 +314,70 @@
   "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Lanham/Junior-Support-Specialist---Fraud-Analytics-Junior--Consultant-_42672",
   "date_posted": "2026-12-18T22:39:29.623000+00:00",
   "date_found": "2026-12-18T22:41:19.036000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Expression Networks",
+  "title": "Junior Data Engineer (DEA)",
+  "location": "Arlington, VA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea",
+  "date_posted": "2026-12-18T22:29:51.067000+00:00",
+  "date_found": "2026-12-19T16:50:13.938417+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Copy of Copy of Software Support Representative",
+  "location": "Los Angeles",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167971879",
+  "date_posted": "2026-12-18T22:17:41.496000+00:00",
+  "date_found": "2026-12-18T22:53:07.280000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Copy of Software Support Representative",
+  "location": "Dallas",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167971187",
+  "date_posted": "2026-12-18T22:17:01.018000+00:00",
+  "date_found": "2026-12-18T22:53:07.280000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Software Support Representative",
+  "location": "New York",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167970102",
+  "date_posted": "2026-12-18T22:15:59.271000+00:00",
+  "date_found": "2026-12-18T22:53:07.280000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -723,6 +803,86 @@
   "advanced_degree": false
  },
  {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Copy of Data Engineer",
+  "location": "San Diego",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167937934",
+  "date_posted": "2026-12-18T17:19:22.050000+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Data Engineer",
+  "location": "Philadelphia",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167937981",
+  "date_posted": "2026-12-18T17:18:50.814000+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Remote Data Architect",
+  "location": "Phoenix",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167936791",
+  "date_posted": "2026-12-18T17:16:03.623000+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Copy of Data Scientist",
+  "location": "New York",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167937079",
+  "date_posted": "2026-12-18T17:11:14.541000+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Copy of Data Scientist",
+  "location": "Los Angeles",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167936449",
+  "date_posted": "2026-12-18T17:07:03.671000+00:00",
+  "date_found": "2026-12-18T17:53:28.582000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Amentum",
   "title": "Junior Systems Engineer",
   "location": "Dahlgren, VA",
@@ -852,6 +1012,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Jobs for Humanity",
+  "title": "Systems Administrator",
+  "location": "Miami",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575",
+  "date_posted": "2026-12-18T15:08:49.853000+00:00",
+  "date_found": "2026-12-18T15:53:56.164000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Rocket Lab",
   "title": "Test Engineer I",
   "location": "Middle River, MD",
@@ -878,6 +1054,38 @@
   "url": "https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801",
   "date_posted": "2026-12-18T14:57:09+00:00",
   "date_found": "2026-12-18T14:59:18.466000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Remote Software Test Engineer",
+  "location": "Las Vegas",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294",
+  "date_posted": "2026-12-18T14:52:46.597000+00:00",
+  "date_found": "2026-12-18T15:53:56.164000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Front-End Developer",
+  "location": "Dallas",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179",
+  "date_posted": "2026-12-18T14:50:17.169000+00:00",
+  "date_found": "2026-12-18T15:53:56.164000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -948,6 +1156,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Jobs for Humanity",
+  "title": "Software Support Representative",
+  "location": "Baltimore",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085",
+  "date_posted": "2026-12-18T14:34:35.709000+00:00",
+  "date_found": "2026-12-18T14:54:10.841000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "AECOM",
   "title": "Entry-Level Electrical Engineering",
   "location": "Chelmsford",
@@ -996,6 +1220,22 @@
   "advanced_degree": true
  },
  {
+  "company": "Jobs for Humanity",
+  "title": "Data Scientist",
+  "location": "Atlanta",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167867727",
+  "date_posted": "2026-12-18T12:08:33.030000+00:00",
+  "date_found": "2026-12-18T12:53:20.629000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Thomson Reuters",
   "title": "100198 - Software Engineer I TR6",
   "location": "",
@@ -1006,6 +1246,38 @@
   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/XMLNAME-100198---Software-Engineer-I-TR6_JREQ206320",
   "date_posted": "2026-12-18T11:53:02.449000+00:00",
   "date_found": "2026-12-18T11:55:29.842000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Data Engineer",
+  "location": "Dallas",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167866589",
+  "date_posted": "2026-12-18T11:51:35.439000+00:00",
+  "date_found": "2026-12-18T12:53:20.629000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Jobs for Humanity",
+  "title": "Remote Data Architect",
+  "location": "San Diego",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167865900",
+  "date_posted": "2026-12-18T11:48:44.095000+00:00",
+  "date_found": "2026-12-18T12:53:20.629000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -2088,6 +2360,22 @@
   "url": "https://www.smxtech.com/careers/?gh_jid=8236416003",
   "date_posted": "2026-12-17T18:50:16.344565+00:00",
   "date_found": "2026-12-17T18:50:16.344565+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Lawrence Livermore National Laboratory",
+  "title": "Instructional Designer/Technical Training Specialist",
+  "location": "Livermore",
+  "pay": "$114,900–$140,712/yr",
+  "tracks": [
+   "design"
+  ],
+  "url": "https://jobs.smartrecruiters.com/LLNL/3743990017515576",
+  "date_posted": "2026-12-17T18:03:27.229000+00:00",
+  "date_found": "2026-12-17T18:54:33.408000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -5993,6 +6281,102 @@
   "advanced_degree": false
  },
  {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Portland - OR - Jr. Developer Program",
+  "location": "Portland, OR",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10633691/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Arlington/Herndon - VA - Jr. Developer Program",
+  "location": "Arlington, VA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10629606/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Sunnyvale - CA - Jr. Developer Program",
+  "location": "Sunnyvale, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10629594/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Seattle/Bellevue - WA - Jr. Developer Program",
+  "location": "Seattle, WA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10629546/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - San Luis Obispo - CA - Jr. Developer Program",
+  "location": "San Luis Obispo, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10628427/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Tempe - AZ - Jr. Developer Program",
+  "location": "Tempe, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10628392/apply",
+  "date_posted": "2026-12-15T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Smiths Detection",
   "title": "CNC Machinist - Operator/Programmer (Evening Shift) - Sign On Bonus",
   "location": "Pasadena",
@@ -7769,6 +8153,54 @@
   "advanced_degree": false
  },
  {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Austin - TX - Jr. Developer Program",
+  "location": "Austin, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10628277/apply",
+  "date_posted": "2026-12-14T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - New York - NY - Jr. Developer Program",
+  "location": "New York City, NY",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10628296/apply",
+  "date_posted": "2026-12-14T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Jr. Software Development Engineer - Santa Cruz - CA - Jr. Developer Program",
+  "location": "Santa Cruz, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10628342/apply",
+  "date_posted": "2026-12-14T17:50:49.586521+00:00",
+  "date_found": "2026-12-19T17:50:49.586521+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "RTX",
   "title": "Jr. Business Analyst (Puerto Rico)",
   "location": "2 Locations",
@@ -8625,54 +9057,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Cowboy Space",
-  "title": "Avionics Engineer",
-  "location": "Kent, WA",
-  "pay": "$110k–$150k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/cowboyspace/cf22a4b9-3f18-4c7a-afb4-03e71b111c75",
-  "date_posted": "2026-12-12T19:44:33.686000+00:00",
-  "date_found": "2026-12-12T19:46:50.516000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amentum",
-  "title": "Network Engineer I",
-  "location": "Waimea, HI",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-HI-Waimea/Network-Engineer-I_R0177966",
-  "date_posted": "2026-12-12T18:53:44.782000+00:00",
-  "date_found": "2026-12-12T18:55:27.340000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Wellmark",
-  "title": "Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise Cloud Engineer 1 level)",
-  "location": "Des Moines",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000166789739",
-  "date_posted": "2026-12-12T15:58:06.823000+00:00",
-  "date_found": "2026-12-12T16:01:42.587000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Oracle",
   "title": "Application Software Engineer New Grad Intern",
   "location": "United States",
@@ -8769,22 +9153,6 @@
   "advanced_degree": false
  },
  {
-  "company": "World View Enterprises",
-  "title": "Software Engineer I (Entry Level)",
-  "location": "Tucson, AZ",
-  "pay": "$75k–$90k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8",
-  "date_posted": "2026-12-11T21:48:08.653000+00:00",
-  "date_found": "2026-12-12T13:50:17.946500+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Stoke Space",
   "title": "Hardware Integration Engineer",
   "location": "Kent, WA",
@@ -8813,23 +9181,6 @@
   "date_found": "2026-12-11T20:34:49.905000+00:00",
   "top_company": true,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Peraton",
-  "title": "Operations Research Associate",
-  "location": "Scott AFB, IL",
-  "pay": "$51k–$82k/yr",
-  "tracks": [
-   "software",
-   "aiml"
-  ],
-  "url": "https://peraton.jibeapply.com/jobs/183877",
-  "date_posted": "2026-12-11T19:33:00+00:00",
-  "date_found": "2026-12-12T12:50:08.724970+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -11993,7 +12344,7 @@
   "company": "M&T Bank",
   "title": "2027 Technology Development Program - Software Engineering (AI & Engineering Platforms)",
   "location": "Buffalo, NY",
-  "pay": null,
+  "pay": "$29.57–$43.99/hr",
   "tracks": [
    "software",
    "aiml"
@@ -28059,22 +28410,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Applied Intuition",
-  "title": "Hardware Integration Engineer - New Grad (2027)",
-  "location": "Sunnyvale, CA",
-  "pay": "$110k–$148k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/applied/4c3cd892-2ef0-40b6-877a-39540a224a5c",
-  "date_posted": "2026-08-18T20:56:48.883000+00:00",
-  "date_found": "2026-08-18T22:58:55+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Relativity Space",
   "title": "AI Software Engineer I",
   "location": "Long Beach, CA",
@@ -30856,22 +31191,6 @@
   "url": "https://jobs.bytedance.com/en/position/7671145911004842245/detail",
   "date_posted": null,
   "date_found": "2026-08-07T22:15:55+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Belvedere Trading",
-  "title": "Quantitative Trader",
-  "location": "Chicago, IL",
-  "pay": "$140k/yr",
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee/apply",
-  "date_posted": null,
-  "date_found": "2026-08-07T22:10:56+00:00",
   "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
