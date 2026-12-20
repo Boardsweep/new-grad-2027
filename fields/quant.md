@@ -2,12 +2,13 @@
 
 # 📈 Quant new grad and entry-level roles
 
-All 62 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
+All 63 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=milliman.com" width="20" height="20" align="absmiddle">&nbsp; **Milliman** | Quantitative Analyst | Chicago,&nbsp;IL<br><sub>-</sub> | Dec&nbsp;18 | <a href="https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d0934886-8cd2-4117-8cff-bc5ba177aec1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=wolve.com" width="20" height="20" align="absmiddle">&nbsp; **Wolve** | Entry-Level Floor Trader ✨ | Chicago,&nbsp;IL<br><sub>$50k–&#8288;$100k/yr</sub> | Dec&nbsp;15 | <a href="https://careers.wolve.com/en/postings/31a7d5ae-564a-47de-98ee-11858b627e4d"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=eversana.com" width="20" height="20" align="absmiddle">&nbsp; **Eversana** | Associate Programmatic Trader ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;14 | <a href="https://jobs.smartrecruiters.com/EVERSANA1/744000166991156"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=jhuapl.edu" width="20" height="20" align="absmiddle">&nbsp; **Johns&nbsp;Hopkins&nbsp;APL** | PhD Graduate - Quantum Algorithms Researcher ✨ 🎓 | Laurel,&nbsp;MD<br><sub>$105k/yr</sub> | Dec&nbsp;14 | <a href="https://careers.jhuapl.edu/jobs/61486"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
