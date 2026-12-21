@@ -1,5 +1,38 @@
 [
  {
+  "company": "Parambil",
+  "title": "Forward Deployed Engineer",
+  "location": "New York City",
+  "pay": "$140k–$180k/yr",
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd",
+  "date_posted": "2026-12-20T00:00:00+00:00",
+  "date_found": "2026-12-20T03:53:01.429000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Base-2 Solutions",
+  "title": "Agile Developer 1",
+  "location": "Annapolis Junction, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5865",
+  "date_posted": null,
+  "date_found": "2026-12-19T21:53:20.009000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Amazon",
   "title": "Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program",
   "location": "San Diego, CA",
@@ -2716,22 +2749,6 @@
   "date_found": "2026-12-17T15:47:08.230000+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Kentro",
-  "title": "Remote Junior Analyst- Hardware Asset Management (VA ESOM)",
-  "location": "United States",
-  "pay": "$68k–$83,600/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://careers.kentro.us/jobs/6140",
-  "date_posted": "2026-12-17T15:20:00+00:00",
-  "date_found": "2026-12-17T15:23:10.891000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -9007,22 +9024,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Clera",
-  "title": "Automation Engineer, Dealership Integrations",
-  "location": "San Francisco",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.ashbyhq.com/Clera/648755cc-7d70-4e74-ab3d-643adb0c2aa8",
-  "date_posted": "2026-12-13T17:06:51.831000+00:00",
-  "date_found": "2026-12-13T17:10:48.567000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Hewlett Packard Enterprise",
   "title": "Electrical Hardware Engineer I - 0T1011",
   "location": "Sunnyvale, CA",
@@ -9069,38 +9070,6 @@
   "date_found": "2026-12-12T08:45:22.321000+00:00",
   "top_company": true,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Terac",
-  "title": "SMB Hiring Managers: Evaluating AI Agents for Junior Roles",
-  "location": "USA",
-  "pay": "$100/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/terac/ee72dafc-2a6c-44be-a29d-0372d89d6e2d",
-  "date_posted": "2026-12-12T02:45:30.416000+00:00",
-  "date_found": "2026-12-13T04:50:11.749437+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Booz Allen Hamilton",
-  "title": "Data Engineer, Junior",
-  "location": "Arlington, VA",
-  "pay": "$48k–$98k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Data-Engineer--Junior_R0255160",
-  "date_posted": "2026-12-12T01:42:52.695000+00:00",
-  "date_found": "2026-12-13T01:55:12.683000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -9281,22 +9250,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Auld & White Constructors",
-  "title": "Software Developer",
-  "location": "Jacksonville, FL",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008",
-  "date_posted": "2026-12-11T17:38:18+00:00",
-  "date_found": "2026-12-13T04:50:11.749437+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Space Kinetic",
   "title": "Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire)",
   "location": "El Segundo, CA",
@@ -9409,39 +9362,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
- },
- {
-  "company": "Qualcomm",
-  "title": "CAD Software Engineer",
-  "location": "San Diego, CA",
-  "pay": "$101,400–$152,200/yr",
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://careers.qualcomm.com/careers/job/446722648303",
-  "date_posted": "2026-12-11T04:50:11.749437+00:00",
-  "date_found": "2026-12-13T04:50:11.749437+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Seattle Children's Hospital",
-  "title": "Research Scientist I - Heczey Lab",
-  "location": "Seattle, WA",
-  "pay": "$27.17–$40.75/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://seattlechildrens.wd5.myworkdayjobs.com/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531",
-  "date_posted": "2026-12-11T04:50:11.749437+00:00",
-  "date_found": "2026-12-13T04:50:11.749437+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
  },
  {
   "company": "Roblox",
@@ -10917,7 +10837,7 @@
   "company": "General Motors",
   "title": "Software Engineer AV HIL Platform and Services – Early Career",
   "location": "Sunnyvale, CA",
-  "pay": null,
+  "pay": "$119,250–$150,850/yr",
   "tracks": [
    "software"
   ],
@@ -10933,7 +10853,7 @@
   "company": "Leidos",
   "title": "Software Developer - EO/IR System Algorithm Development",
   "location": "Huntsville, AL",
-  "pay": null,
+  "pay": "$59,600–$108,100/yr",
   "tracks": [
    "software"
   ],
@@ -11045,7 +10965,7 @@
   "company": "University of Chicago",
   "title": "Data Science Associate",
   "location": "Chicago, IL",
-  "pay": null,
+  "pay": "$29–$33.34/hr",
   "tracks": [
    "aiml"
   ],
@@ -22571,6 +22491,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Striveworks",
+  "title": "Junior Software Engineer",
+  "location": "Austin, TX",
+  "pay": "$100k–$130k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/striveworks/jobs/8002825003",
+  "date_posted": "2026-09-25T00:50:08.694731+00:00",
+  "date_found": "2026-12-10T00:50:08.694731+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Trunk Tools",
   "title": "Forward Deployed Engineer",
   "location": "NYC",
@@ -22759,6 +22695,22 @@
   "date_found": "2026-09-24T02:07:52.743000+00:00",
   "top_company": false,
   "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Striveworks",
+  "title": "Junior Machine Learning Engineer",
+  "location": "Austin, TX",
+  "pay": "$100k–$130k/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://job-boards.greenhouse.io/striveworks/jobs/8002515003",
+  "date_posted": "2026-09-24T00:50:08.694731+00:00",
+  "date_found": "2026-12-10T00:50:08.694731+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
