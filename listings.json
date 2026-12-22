@@ -1,5 +1,86 @@
 [
  {
+  "company": "Actively AI",
+  "title": "Applied Research Engineer, Recent Grad",
+  "location": "New York City",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+  "date_posted": "2026-12-20T20:13:23+00:00",
+  "date_found": "2026-12-20T23:52:47.840000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "FirstEnergy",
+  "title": "Data Analyst 1/2 - Supply Chain Analytics",
+  "location": "Akron, OH",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286",
+  "date_posted": "2026-12-20T19:50:34+00:00",
+  "date_found": "2026-12-20T20:51:22.714000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "GDIT",
+  "title": "Software Applications Developer - Palantir",
+  "location": "Falls Church, VA",
+  "pay": "$108,396–$146,654/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1",
+  "date_posted": "2026-12-20T17:50:06.083529+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "GDIT",
+  "title": "Software Applications Developer - Palantir",
+  "location": "Falls Church, VA",
+  "pay": "$108,396–$146,654/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253",
+  "date_posted": "2026-12-20T17:50:06.083529+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Gartner",
+  "title": "Associate Data Analyst",
+  "location": "2 locations",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+  "date_posted": "2026-12-20T00:00:00+00:00",
+  "date_found": "2026-12-20T15:52:08.014000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Parambil",
   "title": "Forward Deployed Engineer",
   "location": "New York City",
@@ -27,6 +108,22 @@
   "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5865",
   "date_posted": null,
   "date_found": "2026-12-19T21:53:20.009000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Software Engineer, Compute Test",
+  "location": "Agoura Hills, CA",
+  "pay": "$102,200–$163,500/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://career41.sapsf.com/career?career_ns=job_listing&company=teradynein&career_job_req_id=13374",
+  "date_posted": "2026-12-19T18:21:16+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
   "top_company": false,
   "no_sponsorship": true,
   "citizenship_required": false,
@@ -290,7 +387,7 @@
  },
  {
   "company": "Jack Henry",
-  "title": "Software Engineer Early Career",
+  "title": "Early Career Software Engineer (Hybrid position)",
   "location": "2 locations",
   "pay": null,
   "tracks": [
@@ -2540,6 +2637,22 @@
   "date_posted": "2026-12-17T17:50:16.752163+00:00",
   "date_found": "2026-12-18T17:50:16.752163+00:00",
   "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Research Scientist I",
+  "location": "Seattle, WA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://www.amazon.jobs/jobs/10631671/apply",
+  "date_posted": "2026-12-17T17:50:06.083529+00:00",
+  "date_found": "2026-12-20T17:50:06.083529+00:00",
+  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -10153,22 +10266,6 @@
   "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4538884009",
   "date_posted": "2026-12-08T06:08:46+00:00",
   "date_found": "2026-12-08T07:43:59.696000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Ria Money Transfer",
-  "title": "Associate Product Manager - Omnichannel",
-  "location": "Denver, CO",
-  "pay": "$75k–$115k/yr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://jobs.ashbyhq.com/ria-money-transfer/ceebcfd5-cac9-4662-b63a-76f94c4633cc/application?embed=true",
-  "date_posted": "2026-12-08T00:00:00+00:00",
-  "date_found": "2026-12-18T10:52:43.340000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,

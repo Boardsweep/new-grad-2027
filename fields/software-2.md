@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,102 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,105 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,6 +10,10 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **Freedom Consulting** | Junior Software Engineer 744 | Annapolis Junction, MD<br><sub>-</sub> | Jul&nbsp;30 | <a href="https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=cincinnatichildrenshospitalandmedicalcenter.com" width="20" height="20" align="absmiddle">&nbsp; **Cincinnati Children’s Hospital and Medical Center** | Software Developer 1 - Psychiatry | Cincinnati,&nbsp;OH<br><sub>-</sub> | Jul&nbsp;29 | <a href="https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/Developer-I_JR223867"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=tavernresearch.com" width="20" height="20" align="absmiddle">&nbsp; **Tavern&nbsp;Research** | Engineer 1 - Digital Engagement | Chicago,&nbsp;IL<br><sub>-</sub> | Jul&nbsp;28 | <a href="https://ats.rippling.com/tavernresearch/jobs/328ac66c-4c82-4598-8101-3d9fa64bd436"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=appian.com" width="20" height="20" align="absmiddle">&nbsp; **Appian** | Associate Application Engineer | McLean,&nbsp;VA<br><sub>$90k–&#8288;$95k/yr</sub> | Jul&nbsp;23 | <a href="https://job-boards.greenhouse.io/appian/jobs/8035372"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=amazon.com" width="20" height="20" align="absmiddle">&nbsp; **Amazon** | EFA Network Software Engineer 1 - Annapurna Labs 🔥 | Seattle,&nbsp;WA<br><sub>-</sub> | Jul&nbsp;22 | <a href="https://amazon.jobs/en/jobs/10481932/efa-network-software-engineer-i-annapurna-labs"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=supernovatechnology.com" width="20" height="20" align="absmiddle">&nbsp; **Supernova Technology** | Junior Software Engineer | Chicago,&nbsp;IL<br><sub>$80k–&#8288;$100k/yr</sub> | Jul&nbsp;21 | <a href="https://ats.rippling.com/supernova-technology/jobs/7ea1a05c-b0e6-4f1a-b53c-193ce3d91502"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=generaltranslation.com" width="20" height="20" align="absmiddle">&nbsp; **General Translation** | Software Engineer, Product | SF<br><sub>-</sub> | Jul&nbsp;21<br><sub>⚡&nbsp;&lt;1m</sub> | <a href="https://jobs.ashbyhq.com/generaltranslation/e8b7eb44-f36b-4032-a5f4-fff189f29f51"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
