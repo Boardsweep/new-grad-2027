@@ -3,11 +3,11 @@
 
 <a href="https://boardsweep.io/new-grad?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=cta_email"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.png"><img src="assets/cta-email-light.png" height="44" alt="Get the free digest"></picture></a>&nbsp;&nbsp;<a href="https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=cta_instant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-instant-dark.png"><img src="assets/cta-instant-light.png" height="44" alt="Instant alerts, 7 days free"></picture></a>
 
-<img src="assets/stats.svg" width="100%" alt="79 new in the last 24 hours, 2458 open">
+<img src="assets/stats.svg" width="100%" alt="75 new in the last 24 hours, 2461 open">
 </div>
 
 > [!TIP]
-> **This list runs a day behind.** The 79 new grad and entry-level roles we found in the last 24 hours are already in subscribers' inboxes, and appear here tomorrow. [Get a free daily email](https://boardsweep.io/new-grad?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=tip_email), or [get each one the minute the company posts it](https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=tip_instant) with the season pass (7 days free).
+> **This list runs a day behind.** The 75 new grad and entry-level roles we found in the last 24 hours are already in subscribers' inboxes, and appear here tomorrow. [Get a free daily email](https://boardsweep.io/new-grad?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=tip_email), or [get each one the minute the company posts it](https://boardsweep.io/#pricing?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=tip_instant) with the season pass (7 days free).
 
 <br>
 
@@ -15,13 +15,13 @@
 
 | Field | Open now | New this week | |
 | --- | ---: | ---: | --- |
-| 💻 **[Software engineering](fields/software.md)** | 1,084 | 177 | [Email me these, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_software) |
+| 💻 **[Software engineering](fields/software.md)** | 1,085 | 181 | [Email me these, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_software) |
 | 🤖 **[AI, ML and data](fields/aiml.md)** | 622 | 68 | [Email me these, free](https://boardsweep.io/new-grad/aiml?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_aiml) |
-| 📈 **[Quant](fields/quant.md)** | 65 | 5 | [Email me these, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_quant) |
-| 🔧 **[Hardware](fields/hardware.md)** | 505 | 81 | [Email me these, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_hardware) |
+| 📈 **[Quant](fields/quant.md)** | 66 | 5 | [Email me these, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_quant) |
+| 🔧 **[Hardware](fields/hardware.md)** | 505 | 82 | [Email me these, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_hardware) |
 | 📱 **[Product](fields/product.md)** | 94 | 13 | [Email me these, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_product) |
 | 🎨 **[Design](fields/design.md)** | 25 | 11 | [Email me these, free](https://boardsweep.io/new-grad/design?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_design) |
-| 🛡️ **[Security](fields/security.md)** | 44 | 30 | [Email me these, free](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_security) |
+| 🛡️ **[Security](fields/security.md)** | 45 | 30 | [Email me these, free](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=browse_security) |
 
 <br>
 
@@ -31,10 +31,14 @@
 
 ## Software engineering
 
-<sub>This week's 177 of 1,084. <a href="fields/software.md">See all 1,084 (2 pages)</a> · <a href="https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_software">Get only software engineering new grad and entry-level roles by email, free</a></sub>
+<sub>This week's 181 of 1,085. <a href="fields/software.md">See all 1,085 (2 pages)</a> · <a href="https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_software">Get only software engineering new grad and entry-level roles by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=aumovio.com" width="20" height="20" align="absmiddle">&nbsp; **Aumovio** | Test Engineer ✨ 🛂 | New&nbsp;Braunfels<br><sub>$75k–&#8288;$105k/yr</sub> | Dec&nbsp;22 | <a href="https://jobs.smartrecruiters.com/aumovio/744000168527194"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=jobgether.com" width="20" height="20" align="absmiddle">&nbsp; **Jobgether** | Software Developer ✨ | Virginia<br><sub>$100k–&#8288;$120k/yr</sub> | Dec&nbsp;22<br><sub>⚡&nbsp;3m</sub> | <a href="https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=cityofnewyork.us" width="20" height="20" align="absmiddle">&nbsp; **City&nbsp;of&nbsp;New&nbsp;York** | Computer Associate (Software), Level I ✨ | New&nbsp;York<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580466"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=labcorp.com" width="20" height="20" align="absmiddle">&nbsp; **LabCorp** | Test Automation Engineer I ✨ | 2&nbsp;Locations<br><sub>$80k–&#8288;$90k/yr</sub> | Dec&nbsp;22 | <a href="https://labcorp.wd1.myworkdayjobs.com/external/job/USA---NC---Durham---10-Moore-Drive/Test-Automation-Engineer-I_2642828"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=leidos.com" width="20" height="20" align="absmiddle">&nbsp; **Leidos** | Junior Systems Engineer – Reliability &amp; Mission Assurance ✨ | Huntsville,&nbsp;AL<br><sub>$71,650–&#8288;$129,250/yr</sub> | Dec&nbsp;22 | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Systems-Engineer---Reliability---Mission-Assurance_R-00199719"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=gdit.com" width="20" height="20" align="absmiddle">&nbsp; **GDIT** | Junior Systems Engineer - TS/SCI /w poly ✨ 🛂 | Annapolis Junction, MD<br><sub>$81,788–&#8288;$110,654/yr</sub> | Dec&nbsp;22 | <a href="https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Junior-Systems-Engineer---TS-SCI--w-poly_RQ234450"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=seagate.com" width="20" height="20" align="absmiddle">&nbsp; **Seagate Technology** | Test Infrastructure Software Engineer | 2&nbsp;locations<br><sub>$72,571–&#8288;$133,322/yr</sub> | Dec&nbsp;22 | <a href="https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -59,7 +63,7 @@
 | <img src="https://boardsweep.io/api/logo?domain=gdit.com" width="20" height="20" align="absmiddle">&nbsp; **GDIT** | Software Engineer-Jr ✨ 🛂 | Tampa,&nbsp;FL<br><sub>$72,250–&#8288;$97,750/yr</sub> | Dec&nbsp;21 | <a href="https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=amentum.com" width="20" height="20" align="absmiddle">&nbsp; **Amentum** | Junior DevSecOps Engineer/ Developer ✨ 🛂 | Dahlgren,&nbsp;VA<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-DevSecOps-Engineer--Developer_R0178946"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=iongroup.com" width="20" height="20" align="absmiddle">&nbsp; **ION** | Software Developer, 2027 Leadership Development Program, Uniondale | Uniondale,&nbsp;NY<br><sub>$80k–&#8288;$90k/yr</sub> | Dec&nbsp;21<br><sub>⚡&nbsp;2m</sub> | <a href="https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=nvidia.com" width="20" height="20" align="absmiddle">&nbsp; **NVIDIA** | System Software Engineer - New College Grad 2027 🔥 ✨ | US, CA, Santa Clara<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=nvidia.com" width="20" height="20" align="absmiddle">&nbsp; **NVIDIA** | System Software Engineer - New College Grad 2027 🔥 | US, CA, Santa Clara<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=alloypartners.com" width="20" height="20" align="absmiddle">&nbsp; **Alloy&nbsp;Partners** | Software Engineer - Atlanta Based, Digital Health &amp; AI | Atlanta,&nbsp;GA<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://apply.workable.com/alloy-partners/j/427D8B6A74/"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=amazon.com" width="20" height="20" align="absmiddle">&nbsp; **Amazon** | System Development Engineer I, Central Infrastructure Analytics Team (CIAT) 🔥 ✨ | Seattle,&nbsp;WA<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=rheem.com" width="20" height="20" align="absmiddle">&nbsp; **Rheem** | Product Engineer I ✨ | Scottsboro,&nbsp;AL<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4687"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -294,7 +298,7 @@
 
 ## Quant
 
-<sub>This week's 5 of 65. <a href="fields/quant.md">See all 65</a> · <a href="https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_quant">Get only quant new grad and entry-level roles by email, free</a></sub>
+<sub>This week's 5 of 66. <a href="fields/quant.md">See all 66</a> · <a href="https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_quant">Get only quant new grad and entry-level roles by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
@@ -308,10 +312,11 @@
 
 ## Hardware
 
-<sub>This week's 81 of 505. <a href="fields/hardware.md">See all 505</a> · <a href="https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_hardware">Get only hardware new grad and entry-level roles by email, free</a></sub>
+<sub>This week's 82 of 505. <a href="fields/hardware.md">See all 505</a> · <a href="https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_hardware">Get only hardware new grad and entry-level roles by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=moog.com" width="20" height="20" align="absmiddle">&nbsp; **Moog** | Associate Mechatronics Engineer ✨ | Arvada,&nbsp;CO<br><sub>$80k–&#8288;$100k/yr</sub> | Dec&nbsp;22 | <a href="https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Arvada-CO/Associate-Mechatronics-Engineer_R-26-21558-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spacex.com" width="20" height="20" align="absmiddle">&nbsp; **SpaceX** | RFIC Design Engineer (RFIC Engineering) 🔥 ✨ | Redmond,&nbsp;WA<br><sub>$140k–&#8288;$165k/yr</sub> | Dec&nbsp;22<br><sub>⚡&nbsp;4m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8996267002?gh_jid=8996267002"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | RFIC Layout Designer (RFIC Engineering) 🔥 ✨ | Irvine,&nbsp;CA<br><sub>$135k–&#8288;$160k/yr</sub> | Dec&nbsp;22<br><sub>⚡&nbsp;3m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8996299002?gh_jid=8996299002"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Development Test Engineer (Starshield) 🔥 ✨ | Hawthorne,&nbsp;CA<br><sub>$110k–&#8288;$130k/yr</sub> | Dec&nbsp;21<br><sub>⚡&nbsp;4m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -440,10 +445,11 @@
 
 ## Security
 
-<sub>This week's 30 of 44. <a href="fields/security.md">See all 44</a> · <a href="https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_security">Get only security new grad and entry-level roles by email, free</a></sub>
+<sub>This week's 30 of 45. <a href="fields/security.md">See all 45</a> · <a href="https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=track_security">Get only security new grad and entry-level roles by email, free</a></sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=dedalus.com" width="20" height="20" align="absmiddle">&nbsp; **Dedalus** | Junior Data Protection ✨ 🎓 | 3&nbsp;Locations<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://dedalus.wd3.myworkdayjobs.com/External/job/ITA---Florence---Collodi/Junior-Data-Protection_JR109082"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=bankofamerica.com" width="20" height="20" align="absmiddle">&nbsp; **Bank&nbsp;of&nbsp;America** | Corporate Security Military Development Program ✨ | Charlotte<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Charlotte/Corporate-Security-Military-Development-Program_26022974-1"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Corporate Security Military Development Program ✨ | Charlotte<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Corporate-Security-Military-Development-Program_26022974"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spacex.com" width="20" height="20" align="absmiddle">&nbsp; **SpaceX** | Security Engineer (Identity and Access Management) 🔥 ✨ | Redmond,&nbsp;WA<br><sub>$140k–&#8288;$165k/yr</sub> | Dec&nbsp;21<br><sub>⚡&nbsp;5m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -473,7 +479,6 @@
 | <img src="https://boardsweep.io/api/logo?domain=carvana.com" width="20" height="20" align="absmiddle">&nbsp; **Carvana** | Security Operation Center Associate - 3rd Shift ✨ 🛂 | Tempe,&nbsp;AZ<br><sub>-</sub> | Dec&nbsp;16<br><sub>⚡&nbsp;3m</sub> | <a href="https://www.carvana.com/careers/apply?gh_jid=8496206"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=fifththirdbank.com" width="20" height="20" align="absmiddle">&nbsp; **Fifth&nbsp;Third&nbsp;Bank** | Information Security Engineer I- Privileged Access Management ✨ | Cincinnati,&nbsp;OH<br><sub>-</sub> | Dec&nbsp;16 | <a href="https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Information-Security-Engineer-I--Privileged-Access-Management_R76116"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=peraton.com" width="20" height="20" align="absmiddle">&nbsp; **Peraton** | Junior Penetration Tester ✨ 🛂 | Arlington,&nbsp;VA<br><sub>$66k–&#8288;$106k/yr</sub> | Dec&nbsp;16 | <a href="https://peraton.jibeapply.com/jobs/184801"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=amentum.com" width="20" height="20" align="absmiddle">&nbsp; **Amentum** | Content Developer 1 ✨ | Hanover,&nbsp;MD<br><sub>-</sub> | Dec&nbsp;16 | <a href="https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Content-Developer-1_R0178480"><img src="assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 ---
 
@@ -485,6 +490,6 @@
 
 Also see: [Summer 2027 internships](https://github.com/Boardsweep/summer-2027-internships) · [Every role, filterable, on boardsweep.io](https://boardsweep.io/new-grad?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=footer)
 
-<sub>⚡ is measured from the time the company published the posting, where its job board gives one. Updated Dec 23, 2026 at 06:11 UTC. Not affiliated with any company listed.</sub>
+<sub>⚡ is measured from the time the company published the posting, where its job board gives one. Updated Dec 23, 2026 at 13:59 UTC. Not affiliated with any company listed.</sub>
 
 </div>

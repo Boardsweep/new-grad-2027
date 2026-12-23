@@ -2,12 +2,13 @@
 
 # 🛡️ Security new grad and entry-level roles
 
-All 44 open security new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_security), or [get them by email, free](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_security).
+All 45 open security new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_security), or [get them by email, free](https://boardsweep.io/new-grad/security?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_security).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=dedalus.com" width="20" height="20" align="absmiddle">&nbsp; **Dedalus** | Junior Data Protection ✨ 🎓 | 3&nbsp;Locations<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://dedalus.wd3.myworkdayjobs.com/External/job/ITA---Florence---Collodi/Junior-Data-Protection_JR109082"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=bankofamerica.com" width="20" height="20" align="absmiddle">&nbsp; **Bank&nbsp;of&nbsp;America** | Corporate Security Military Development Program ✨ | Charlotte<br><sub>-</sub> | Dec&nbsp;22 | <a href="https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Charlotte/Corporate-Security-Military-Development-Program_26022974-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Corporate Security Military Development Program ✨ | Charlotte<br><sub>-</sub> | Dec&nbsp;21 | <a href="https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Corporate-Security-Military-Development-Program_26022974"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spacex.com" width="20" height="20" align="absmiddle">&nbsp; **SpaceX** | Security Engineer (Identity and Access Management) 🔥 ✨ | Redmond,&nbsp;WA<br><sub>$140k–&#8288;$165k/yr</sub> | Dec&nbsp;21<br><sub>⚡&nbsp;5m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
