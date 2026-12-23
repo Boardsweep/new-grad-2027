@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,083 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,084 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,6 +10,9 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=itradenetwork.com" width="20" height="20" align="absmiddle">&nbsp; **iTradeNetwork** | AI/ML Software Engineer | Oakland,&nbsp;CA<br><sub>-</sub> | Jul&nbsp;9 | <a href="https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| **Pylon** | Software Engineer New Grad | SF<br><sub>$150k–&#8288;$180k/yr</sub> | Jul&nbsp;9 | <a href="https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d/application"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=peraton.com" width="20" height="20" align="absmiddle">&nbsp; **Peraton** | Junior Software Engineer | Annapolis Junction, MD<br><sub>$80k–&#8288;$128k/yr</sub> | Jul&nbsp;9 | <a href="https://careers-peraton.icims.com/jobs/168379/job?mobile=true&amp;needsRedirect=false"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=jumptrading.com" width="20" height="20" align="absmiddle">&nbsp; **Jump&nbsp;Trading** | Campus Systems Engineer (Full-Time) 🔥 | Chicago<br><sub>-</sub> | Jul&nbsp;8<br><sub>⚡&nbsp;&lt;1m</sub> | <a href="https://www.jumptrading.com/hr/job?gh_jid=8008112"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=psu.edu" width="20" height="20" align="absmiddle">&nbsp; **Pennsylvania State University** | Software Engineer 🛂 | State College, PA<br><sub>$92,100–&#8288;$174,708/yr</sub> | Jul&nbsp;6 | <a href="https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=notion.com" width="20" height="20" align="absmiddle">&nbsp; **Notion** | Software Engineer – Early Career - AI 🔥 | SF<br><sub>-</sub> | Jul&nbsp;6 | <a href="https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28/application"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
