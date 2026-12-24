@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,091 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,087 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,10 +10,6 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=monogramhealth.com" width="20" height="20" align="absmiddle">&nbsp; **Monogram** | Software Engineer | San&nbsp;Mateo,&nbsp;CA<br><sub>-</sub> | Jul&nbsp;21 | <a href="https://jobs.ashbyhq.com/monogram/83fe2f22-953f-4848-b09c-fc9d78c655d1/application?embed=true"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=pmg.com" width="20" height="20" align="absmiddle">&nbsp; **PMG** | Graduate Leadership Program - AI &amp; Software Engineering 🛂 | Dallas,&nbsp;TX<br><sub>-</sub> | Jul&nbsp;20 | <a href="https://job-boards.greenhouse.io/pmg/jobs/8587038002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=globusmedical.com" width="20" height="20" align="absmiddle">&nbsp; **Globus&nbsp;Medical** | Associate Software Engineer | King of Prussia, PA<br><sub>-</sub> | Jul&nbsp;20 | <a href="https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Software-Engineer_JR106980-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=faros.ai" width="20" height="20" align="absmiddle">&nbsp; **Faros&nbsp;AI** | Software Engineer New Grad | San&nbsp;Mateo,&nbsp;CA<br><sub>$100k–&#8288;$180k/yr</sub> | Jul&nbsp;15 | <a href="https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066/application?embed=true"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=instalily.ai" width="20" height="20" align="absmiddle">&nbsp; **InstaLILY** | Software Engineer 1 - General | 2&nbsp;locations<br><sub>$100k–&#8288;$120k/yr</sub> | Jul&nbsp;14 | <a href="https://job-boards.greenhouse.io/instalilyai/jobs/4271757009"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=fiverings.com" width="20" height="20" align="absmiddle">&nbsp; **Five Rings Capital** | Campus Full Time - Software Developer 🔥 | NYC<br><sub>$300k/yr</sub> | Jul&nbsp;14 | <a href="https://job-boards.greenhouse.io/fiveringsllc/jobs/5349839008"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=hudsonrivertrading.com" width="20" height="20" align="absmiddle">&nbsp; **Hudson River Trading** | Software Engineer - C++ or Python 🔥 | 3&nbsp;locations<br><sub>-</sub> | Jul&nbsp;13 | <a href="https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
