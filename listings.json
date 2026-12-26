@@ -1,5 +1,37 @@
 [
  {
+  "company": "Hilco Vision",
+  "title": "Associate Product Manager",
+  "location": "Mansfield, MA",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
+  "date_posted": "2026-12-25T02:56:18+00:00",
+  "date_found": "2026-12-25T03:54:28.319000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Decision Technologies",
+  "title": "Junior Software Engineer",
+  "location": "Washington, DC",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+  "date_posted": "2026-12-24T23:43:42+00:00",
+  "date_found": "2026-12-25T00:53:43.615000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Hewlett Packard Enterprise",
   "title": "Software Engineer I",
   "location": "Sunnyvale, CA",
@@ -1901,6 +1933,22 @@
   "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/South-Bend-IN/Power-Quality-Engineer-Associate---Engineer_R22081",
   "date_posted": "2026-12-22T16:42:46.411000+00:00",
   "date_found": "2026-12-22T16:56:48.721000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Nova Biomedical",
+  "title": "Software Engineer 1",
+  "location": "Waltham, MA",
+  "pay": "$80k–$100k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+  "date_posted": "2026-12-22T16:30:37+00:00",
+  "date_found": "2026-12-25T00:53:43.615000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -5322,86 +5370,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Leidos",
-  "title": "Early Career Air Defense Systems Engineer",
-  "location": "Huntsville, AL",
-  "pay": "$71,650–$129,250/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484",
-  "date_posted": "2026-12-18T04:41:16.347000+00:00",
-  "date_found": "2026-12-18T04:55:43.839000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Creatify",
-  "title": "Product UI/UX Designer - Junior Level",
-  "location": "San Francisco Bay Area",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a",
-  "date_posted": "2026-12-18T04:39:40.976000+00:00",
-  "date_found": "2026-12-18T04:53:04.070000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Schweitzer Engineering Laboratories",
-  "title": "Associate Product Engineer",
-  "location": "Washington - Pullman",
-  "pay": "$92,200–$136,500/yr",
-  "tracks": [
-   "product"
-  ],
-  "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Product-Engineer_2026-25634",
-  "date_posted": null,
-  "date_found": "2026-12-18T02:55:12.426000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "SpaceX",
-  "title": "Electrical Engineer, Infrastructure (Palo Alto)",
-  "location": "Palo Alto, CA",
-  "pay": "$130k–$155k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002",
-  "date_posted": "2026-12-18T01:44:30+00:00",
-  "date_found": "2026-12-18T01:50:21.618000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Applied Materials",
-  "title": "New College Grad - Process Engineer - MS/PhD (Winter 2026)",
-  "location": "Santa Clara, CA",
-  "pay": "$124k–$171k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201",
-  "date_posted": "2026-12-18T01:36:10.831000+00:00",
-  "date_found": "2026-12-18T01:38:19.244000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
   "company": "NVIDIA",
   "title": "Developer Technology Engineer, AI - New College Grad 2026",
   "location": "6 Locations",
@@ -5415,54 +5383,6 @@
   "date_found": "2026-12-18T01:35:18.785000+00:00",
   "top_company": true,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Kin",
-  "title": "AI Analyst",
-  "location": "Remote",
-  "pay": "$70k–$80k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc",
-  "date_posted": "2026-12-18T00:41:16.967000+00:00",
-  "date_found": "2026-12-18T00:54:21.748000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "AbbVie",
-  "title": "Software Engineer, Manufacturing Business Technology Solutions",
-  "location": "Tempe",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017525706",
-  "date_posted": "2026-12-18T00:21:37.817000+00:00",
-  "date_found": "2026-12-18T00:26:19.229000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "VetsEZ",
-  "title": "Junior ICAM Engineer (Remote Opportunity)",
-  "location": "Charleston, SC",
-  "pay": null,
-  "tracks": [
-   "security"
-  ],
-  "url": "https://vetsez.breezy.hr/p/113ee8247ef301-junior-icam-engineer-remote-opportunity",
-  "date_posted": "2026-12-18T00:21:06.122000+00:00",
-  "date_found": "2026-12-18T00:54:21.748000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -5822,22 +5742,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Oracle",
-  "title": "Data Management Analyst I",
-  "location": "Tampa, FL",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/41546",
-  "date_posted": "2026-12-18T00:00:00+00:00",
-  "date_found": "2026-12-18T05:53:00.621000+00:00",
-  "top_company": true,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Adaptive Security",
   "title": "Data Annotation Analyst",
   "location": "NYC",
@@ -5871,71 +5775,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Travelers",
-  "title": "Data Engineer I (Databricks , AWS , AI)",
-  "location": "Hartford, CT",
-  "pay": "$112k–$184,800/yr",
-  "tracks": [
-   "software",
-   "aiml"
-  ],
-  "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--Databricks---AWS---AI-_R-54250",
-  "date_posted": "2026-12-17T23:48:16.810000+00:00",
-  "date_found": "2026-12-17T23:55:14.992000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Hargroveepc",
-  "title": "I&E Designer I",
-  "location": "2 Locations",
-  "pay": null,
-  "tracks": [
-   "design"
-  ],
-  "url": "https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Pasadena-TX/I-E-Designer-I_2026-001495",
-  "date_posted": "2026-12-17T23:41:49.964000+00:00",
-  "date_found": "2026-12-17T23:55:14.992000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "State of North Carolina",
-  "title": "Security and Compliance Specialist I",
-  "location": "Wake County, NC",
-  "pay": "$75,818–$113,727/yr",
-  "tracks": [
-   "security"
-  ],
-  "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Security-and-Compliance-Specialist-I_JR-130616-1",
-  "date_posted": "2026-12-17T23:40:29.754000+00:00",
-  "date_found": "2026-12-17T23:55:14.992000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Northwestern Medicine",
-  "title": "Analytics Support Analyst",
-  "location": "Chicago, IL",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459",
-  "date_posted": "2026-12-17T22:03:42+00:00",
-  "date_found": "2026-12-17T23:54:02.740000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "NorthwesternMedicine",
   "title": "Solutions Engineer Associate",
   "location": "Chicago",
@@ -5945,38 +5784,6 @@
   ],
   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
   "date_posted": "2026-12-17T21:57:13+00:00",
-  "date_found": "2026-12-17T23:54:02.740000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NorthwesternMedicine",
-  "title": "Systems Engineer Associate",
-  "location": "Chicago",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762510",
-  "date_posted": "2026-12-17T21:55:43.946000+00:00",
-  "date_found": "2026-12-17T23:54:02.740000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NorthwesternMedicine",
-  "title": "Software Developer Associate",
-  "location": "Chicago",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005",
-  "date_posted": "2026-12-17T21:48:57+00:00",
   "date_found": "2026-12-17T23:54:02.740000+00:00",
   "top_company": false,
   "no_sponsorship": false,
@@ -6626,22 +6433,6 @@
   "date_found": "2026-12-18T00:54:21.748000+00:00",
   "top_company": false,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "USAA",
-  "title": "Entry-Level Full-Stack Software Engineer",
-  "location": "San Antonio Home Office I",
-  "pay": "$63,590–$121,530/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830",
-  "date_posted": "2026-12-17T00:00:00+00:00",
-  "date_found": "2026-12-17T23:55:14.992000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -7369,22 +7160,6 @@
   "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
   "date_posted": "2026-12-15T21:44:23+00:00",
   "date_found": "2026-12-15T22:48:59.379000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Relativity Space",
-  "title": "Manufacturing Test Engineer I, Vehicle Integration",
-  "location": "Long Beach, CA",
-  "pay": "$93k–$139k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://boards.greenhouse.io/relativity/jobs/8987558002?gh_jid=8987558002",
-  "date_posted": "2026-12-15T21:29:42+00:00",
-  "date_found": "2026-12-15T21:32:06.395000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -36623,22 +36398,6 @@
   "url": "https://job-boards.greenhouse.io/textnowinc/jobs/4221596009",
   "date_posted": "2026-05-08T17:06:15+00:00",
   "date_found": "2026-05-08T17:06:15+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Icon",
-  "title": "Founding Engineer",
-  "location": "NYC",
-  "pay": null,
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://jobs.ashbyhq.com/icon/8de569c7-814f-4ffe-9c21-a92d7b806be2/application",
-  "date_posted": null,
-  "date_found": "2026-05-07T22:08:41+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
