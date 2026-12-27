@@ -1,5 +1,150 @@
 [
  {
+  "company": "TetraMem",
+  "title": "Software Engineer 1 - Compiler & Runtime",
+  "location": "San Jose, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply",
+  "date_posted": "2026-12-26T16:14:19+00:00",
+  "date_found": "2026-12-26T16:53:57.229000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Hardware Verification Engineer New Grad",
+  "location": "North Reading, MA",
+  "pay": "$69,700–$111,500/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1439675600/?ats=successfactors",
+  "date_posted": "2026-12-26T15:22:37+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Hardware Verification Engineer New Grad",
+  "location": "North Reading, MA",
+  "pay": "$69,700–$111,500/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1440199500/?ats=successfactors",
+  "date_posted": "2026-12-26T15:22:28+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Factory Applications Engineer New Grad",
+  "location": "North Reading, MA",
+  "pay": "$82,800–$132,500/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1459187400/?ats=successfactors",
+  "date_posted": "2026-12-26T15:22:17+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Teradyne",
+  "title": "Hardware Verification Engineer New Grad",
+  "location": "Agoura Hills, CA",
+  "pay": "$69,700–$111,500/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1441953400/?ats=successfactors",
+  "date_posted": "2026-12-26T15:22:03+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Rocketdyne",
+  "title": "Associate Electrical Test Systems Engineer",
+  "location": "Mason, OH",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1",
+  "date_posted": "2026-12-26T15:11:25+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Identity Digital",
+  "title": "Software Engineer 1",
+  "location": "Bellevue, WA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+  "date_posted": "2026-12-26T15:05:06+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Identity Digital",
+  "title": "Associate Product Manager",
+  "location": "Denver, CO",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply",
+  "date_posted": "2026-12-26T15:05:05+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Deloitte",
+  "title": "Palantir AI and Data Science Engineer",
+  "location": "Detroit, MI",
+  "pay": "$102,500–$170,900/yr",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://apply.deloitte.com/careers/JobDetail/350157",
+  "date_posted": null,
+  "date_found": "2026-12-26T13:50:07.756005+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Auria",
   "title": "Junior Software Developer",
   "location": "2 locations",
@@ -4773,6 +4918,39 @@
   "advanced_degree": false
  },
  {
+  "company": "Metropolitan Council",
+  "title": "Associate Data Engineer",
+  "location": "Minneapolis, MN",
+  "pay": "$85,030.40–$137,987.20/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0",
+  "date_posted": "2026-12-21T06:00:00+00:00",
+  "date_found": "2026-12-26T16:53:57.229000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Donald Danforth Plant Science Center",
+  "title": "Data Scientist 1 - Research Software Developer",
+  "location": "St. Louis, MO",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996",
+  "date_posted": "2026-12-21T00:00:00+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "NVIDIA",
   "title": "System Software Engineer - New College Grad 2027",
   "location": "US, CA, Santa Clara",
@@ -5243,22 +5421,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Base-2 Solutions",
-  "title": "Agile Developer 1",
-  "location": "Annapolis Junction, MD",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5865",
-  "date_posted": null,
-  "date_found": "2026-12-19T21:53:20.009000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Lasting Change",
   "title": "Data Solutions Associate",
   "location": "Fort Wayne, IN",
@@ -5287,22 +5449,6 @@
   "date_found": "2026-12-20T17:50:06.083529+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program",
-  "location": "San Diego, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10633694/apply",
-  "date_posted": "2026-12-19T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -5433,22 +5579,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
- },
- {
-  "company": "Expression Networks",
-  "title": "Junior Data Engineer (DEA)",
-  "location": "Arlington, VA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea",
-  "date_posted": "2026-12-18T22:29:51.067000+00:00",
-  "date_found": "2026-12-19T16:50:13.938417+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
  },
  {
   "company": "Twitch",
@@ -6712,6 +6842,40 @@
   "advanced_degree": false
  },
  {
+  "company": "State of Louisiana",
+  "title": "Education Research Analyst 1",
+  "location": "Baton Rouge, LA",
+  "pay": "$3,983.20–$6,124/mo",
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0",
+  "date_posted": "2026-12-16T06:00:00+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Red Cat Holdings",
+  "title": "Junior Autonomy and Applied AI Software Engineer",
+  "location": "Fort Pierce, FL",
+  "pay": null,
+  "tracks": [
+   "software",
+   "aiml"
+  ],
+  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+  "date_posted": "2026-12-16T00:00:00+00:00",
+  "date_found": "2026-12-26T15:55:18.932000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Northrop Grumman",
   "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
   "location": "United States-California-Manhattan Beach",
@@ -7114,102 +7278,6 @@
   "date_found": "2026-08-20T00:00:00+00:00",
   "top_company": false,
   "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Portland - OR - Jr. Developer Program",
-  "location": "Portland, OR",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10633691/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Arlington/Herndon - VA - Jr. Developer Program",
-  "location": "Arlington, VA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10629606/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Sunnyvale - CA - Jr. Developer Program",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10629594/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Seattle/Bellevue - WA - Jr. Developer Program",
-  "location": "Seattle, WA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10629546/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - San Luis Obispo - CA - Jr. Developer Program",
-  "location": "San Luis Obispo, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10628427/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Tempe - AZ - Jr. Developer Program",
-  "location": "Tempe, AZ",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10628392/apply",
-  "date_posted": "2026-12-15T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -7713,54 +7781,6 @@
   "date_posted": "2026-12-14T19:07:37+00:00",
   "date_found": "2026-12-15T00:48:18.555000+00:00",
   "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Austin - TX - Jr. Developer Program",
-  "location": "Austin, TX",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10628277/apply",
-  "date_posted": "2026-12-14T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - New York - NY - Jr. Developer Program",
-  "location": "New York City, NY",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10628296/apply",
-  "date_posted": "2026-12-14T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Amazon",
-  "title": "Jr. Software Development Engineer - Santa Cruz - CA - Jr. Developer Program",
-  "location": "Santa Cruz, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.amazon.jobs/jobs/10628342/apply",
-  "date_posted": "2026-12-14T17:50:49.586521+00:00",
-  "date_found": "2026-12-19T17:50:49.586521+00:00",
-  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -31978,22 +31998,6 @@
   "url": "https://job-boards.greenhouse.io/drweng/jobs/8030406",
   "date_posted": null,
   "date_found": "2026-07-13T22:15:50+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Akuna Capital",
-  "title": "Junior Quantitative Researcher",
-  "location": "Chicago, IL",
-  "pay": "$145k/yr",
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-  "date_posted": null,
-  "date_found": "2026-07-13T22:09:55+00:00",
   "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,

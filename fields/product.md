@@ -2,12 +2,13 @@
 
 # 📱 Product new grad and entry-level roles
 
-All 87 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
+All 88 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **Identity&nbsp;Digital** | Associate Product Manager | Denver,&nbsp;CO<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=ibm.com" width="20" height="20" align="absmiddle">&nbsp; **IBM** | Entry Level Product Management | Poughkeepsie,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=hmsa.com" width="20" height="20" align="absmiddle">&nbsp; **HMSA** | Associate Technical Product Manager | Honolulu,&nbsp;HI<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=hilcovision.com" width="20" height="20" align="absmiddle">&nbsp; **Hilco&nbsp;Vision** | Associate Product Manager | Mansfield,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
