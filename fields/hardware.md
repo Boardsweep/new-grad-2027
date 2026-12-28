@@ -2,12 +2,14 @@
 
 # 🔧 Hardware new grad and entry-level roles
 
-All 462 open hardware new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware), or [get them by email, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware).
+All 464 open hardware new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware), or [get them by email, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **Rochester Electronics** | Electronic Tester 1 | Newburyport,&nbsp;MA<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://workatrochester.csod.com/ux/ats/careersite/1/requisition/1047/application?c=workatrochester"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=liquidtechnology.net" width="20" height="20" align="absmiddle">&nbsp; **Liquid&nbsp;Technology** | Level 1 Computer Hardware Technician | Brooklyn,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=teradyne.com" width="20" height="20" align="absmiddle">&nbsp; **Teradyne** | Hardware Verification Engineer New Grad 🛂 | North Reading, MA<br><sub>$69,700–&#8288;$111,500/yr</sub> | Dec&nbsp;26 | <a href="https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1439675600/?ats=successfactors"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Hardware Verification Engineer New Grad 🛂 | North Reading, MA<br><sub>$69,700–&#8288;$111,500/yr</sub> | Dec&nbsp;26 | <a href="https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1440199500/?ats=successfactors"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Factory Applications Engineer New Grad 🛂 | North Reading, MA<br><sub>$82,800–&#8288;$132,500/yr</sub> | Dec&nbsp;26 | <a href="https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1459187400/?ats=successfactors"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

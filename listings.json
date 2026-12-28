@@ -1,5 +1,85 @@
 [
  {
+  "company": "OpenBots",
+  "title": "Junior AI Engineer",
+  "location": "Sunrise, FL",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+  "date_posted": "2026-12-27T00:15:20+00:00",
+  "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Mobility Ideal Health",
+  "title": "Software Engineer 1",
+  "location": "Edison, NJ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073",
+  "date_posted": "2026-12-26T23:58:34+00:00",
+  "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Rochester Electronics",
+  "title": "Electronic Tester 1",
+  "location": "Newburyport, MA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://workatrochester.csod.com/ux/ats/careersite/1/requisition/1047/application?c=workatrochester",
+  "date_posted": "2026-12-26T23:51:06+00:00",
+  "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Liquid Technology",
+  "title": "Level 1 Computer Hardware Technician",
+  "location": "Brooklyn, NY",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply",
+  "date_posted": "2026-12-26T23:48:15+00:00",
+  "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Brewer Science",
+  "title": "Data Scientist 1, 2, Or 3",
+  "location": "Rolla, MO",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7",
+  "date_posted": "2026-12-26T23:03:19+00:00",
+  "date_found": "2026-12-26T23:54:37.622000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "TetraMem",
   "title": "Software Engineer 1 - Compiler & Runtime",
   "location": "San Jose, CA",
@@ -13168,6 +13248,22 @@
   "advanced_degree": false
  },
  {
+  "company": "Lanteris Space",
+  "title": "Simulation Software Engineer",
+  "location": "Remote",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/san-jose-ca/simulation-software-engineer_r24263",
+  "date_posted": "2026-11-11T19:30:31+00:00",
+  "date_found": "2026-12-10T12:50:17.869819+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Twitch",
   "title": "Software Engineer I, Commerce",
   "location": "San Francisco, CA",
@@ -18869,23 +18965,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Mach Industries",
-  "title": "Flight Software Engineer",
-  "location": "Huntington Beach, CA",
-  "pay": null,
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://job-boards.greenhouse.io/machindustries/jobs/4385531009",
-  "date_posted": "2026-10-06T06:47:57+00:00",
-  "date_found": "2026-10-06T07:51:26.357000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Astera Labs",
   "title": "Product Applications Engineer",
   "location": "San Jose, CA",
@@ -23576,6 +23655,23 @@
   "url": "https://job-boards.greenhouse.io/atomicobject/jobs/4390717009",
   "date_posted": "2026-09-01T17:12:05+00:00",
   "date_found": "2026-09-01T17:12:05+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Mach Industries",
+  "title": "Flight Software Engineer",
+  "location": "Huntington Beach, CA",
+  "pay": null,
+  "tracks": [
+   "software",
+   "hardware"
+  ],
+  "url": "https://job-boards.greenhouse.io/machindustries/jobs/4385531009",
+  "date_posted": "2026-09-01T16:00:14+00:00",
+  "date_found": "2026-10-06T07:51:26.357000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
