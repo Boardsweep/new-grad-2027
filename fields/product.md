@@ -2,12 +2,14 @@
 
 # 📱 Product new grad and entry-level roles
 
-All 88 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
+All 90 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=petmate.com" width="20" height="20" align="absmiddle">&nbsp; **Petmate** | Associate Product Manager - Consumer Goods | Arlington,&nbsp;TX<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&amp;jobId=9201243687224_1&amp;requisitionId=9201243687224_1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=tacony.com" width="20" height="20" align="absmiddle">&nbsp; **Tacony** | Associate Product Manager | Fenton,&nbsp;MO<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&amp;jobId=9201221153444_94&amp;requisitionId=9201221153444_94"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | **Identity&nbsp;Digital** | Associate Product Manager | Denver,&nbsp;CO<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=ibm.com" width="20" height="20" align="absmiddle">&nbsp; **IBM** | Entry Level Product Management | Poughkeepsie,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=hmsa.com" width="20" height="20" align="absmiddle">&nbsp; **HMSA** | Associate Technical Product Manager | Honolulu,&nbsp;HI<br><sub>-</sub> | Dec&nbsp;25 | <a href="https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

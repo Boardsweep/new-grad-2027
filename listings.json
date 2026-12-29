@@ -1,5 +1,102 @@
 [
  {
+  "company": "Wolverine Trading",
+  "title": "Software Engineer – N-Tiered Software Developer",
+  "location": "Chicago, IL",
+  "pay": "$80k–$120k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://careers.wolve.com/en/postings/ce3f9cb7-4219-4676-8241-5c8b7903d4c6",
+  "date_posted": "2026-12-28T01:50:30.498249+00:00",
+  "date_found": "2026-12-28T01:50:30.498249+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Petmate",
+  "title": "Associate Product Manager - Consumer Goods",
+  "location": "Arlington, TX",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1",
+  "date_posted": "2026-12-28T00:03:48+00:00",
+  "date_found": "2026-12-28T00:54:59.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Tacony",
+  "title": "Associate Product Manager",
+  "location": "Fenton, MO",
+  "pay": null,
+  "tracks": [
+   "product"
+  ],
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94",
+  "date_posted": "2026-12-27T23:57:45+00:00",
+  "date_found": "2026-12-28T00:54:59.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "NIKSUN",
+  "title": "Junior Engineer - Products, Python",
+  "location": "Princeton, NJ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+  "date_posted": "2026-12-27T23:52:59+00:00",
+  "date_found": "2026-12-28T00:54:59.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Advantest",
+  "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+  "location": "San Jose, CA",
+  "pay": null,
+  "tracks": [
+   "aiml",
+   "software"
+  ],
+  "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+  "date_posted": "2026-12-27T23:40:18+00:00",
+  "date_found": "2026-12-28T00:54:59.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Advantest",
+  "title": "Entry-Level Application Engineer - Semiconductor Test",
+  "location": "San Jose, CA",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100",
+  "date_posted": "2026-12-27T23:40:17+00:00",
+  "date_found": "2026-12-28T00:54:59.284000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "Guidehouse",
   "title": "Palantir Foundry Engineer I",
   "location": "5 Locations",
@@ -74,6 +171,54 @@
   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
   "date_posted": "2026-12-27T00:15:20+00:00",
   "date_found": "2026-12-27T00:54:54.479000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ebfr",
+  "title": "Electrical Engineer I",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218",
+  "date_posted": "2026-12-27T00:00:00+00:00",
+  "date_found": "2026-12-27T23:20:15.558000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ebfr",
+  "title": "Electrical Engineer I",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12218",
+  "date_posted": "2026-12-27T00:00:00+00:00",
+  "date_found": "2026-12-27T23:20:15.558000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Ebfr",
+  "title": "Electrical Engineer I",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/12218",
+  "date_posted": "2026-12-27T00:00:00+00:00",
+  "date_found": "2026-12-27T23:20:15.558000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -32064,6 +32209,22 @@
   "url": "https://job-boards.greenhouse.io/drweng/jobs/8030406",
   "date_posted": null,
   "date_found": "2026-07-13T22:15:50+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Akuna Capital",
+  "title": "Junior Quantitative Researcher",
+  "location": "Chicago, IL",
+  "pay": "$145k/yr",
+  "tracks": [
+   "quant"
+  ],
+  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
+  "date_posted": null,
+  "date_found": "2026-07-13T22:09:55+00:00",
   "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,

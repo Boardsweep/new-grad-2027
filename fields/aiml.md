@@ -2,12 +2,13 @@
 
 # 🤖 AI, ML and data new grad and entry-level roles
 
-All 610 open ai, ml and data new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/aiml?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/new-grad/aiml?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_aiml).
+All 611 open ai, ml and data new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/aiml?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_aiml), or [get them by email, free](https://boardsweep.io/new-grad/aiml?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_aiml).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=advantest.com" width="20" height="20" align="absmiddle">&nbsp; **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San&nbsp;Jose,&nbsp;CA<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=openbots.ai" width="20" height="20" align="absmiddle">&nbsp; **OpenBots** | Junior AI Engineer | Sunrise,&nbsp;FL<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&amp;id=8a7887a8a1f5f44e01a2079a7ebc0454"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=brewerscience.com" width="20" height="20" align="absmiddle">&nbsp; **Brewer&nbsp;Science** | Data Scientist 1, 2, Or 3 🛂 | Rolla,&nbsp;MO<br><sub>-</sub> | Dec&nbsp;26 | <a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&amp;id=8a78839fa2397dff01a264f6738f1cb7"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=deloitte.com" width="20" height="20" align="absmiddle">&nbsp; **Deloitte** | Palantir AI and Data Science Engineer | Detroit,&nbsp;MI<br><sub>$102,500–&#8288;$170,900/yr</sub> | Dec&nbsp;26 | <a href="https://apply.deloitte.com/careers/JobDetail/350157"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

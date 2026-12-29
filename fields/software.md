@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,039 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,041 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 1 of 2: **1** · [2](software-2.md)
 
@@ -10,6 +10,8 @@ Page 1 of 2: **1** · [2](software-2.md)
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=wolve.com" width="20" height="20" align="absmiddle">&nbsp; **Wolverine&nbsp;Trading** | Software Engineer – N-Tiered Software Developer | Chicago,&nbsp;IL<br><sub>$80k–&#8288;$120k/yr</sub> | Dec&nbsp;28 | <a href="https://careers.wolve.com/en/postings/ce3f9cb7-4219-4676-8241-5c8b7903d4c6"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=niksun.com" width="20" height="20" align="absmiddle">&nbsp; **NIKSUN** | Junior Engineer - Products, Python | Princeton,&nbsp;NJ<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&amp;jobId=9206126317777_1&amp;requisitionId=9206126317777_1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=guidehouse.com" width="20" height="20" align="absmiddle">&nbsp; **Guidehouse** | Palantir Foundry Engineer I ✨ | 5&nbsp;Locations<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://guidehouse.wd1.myworkdayjobs.com/external/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=tylertech.com" width="20" height="20" align="absmiddle">&nbsp; **Tyler Technologies** | Software Engineer | Yarmouth,&nbsp;ME<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://jobs.jobvite.com/tylertech/job/owuizfwB"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=pioneeringevolution.com" width="20" height="20" align="absmiddle">&nbsp; **Pioneering Evolution** | Junior Software Engineer - .NET/Angular | Arlington,&nbsp;VA<br><sub>-</sub> | Dec&nbsp;27 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&amp;jobId=9201656471906_1&amp;requisitionId=9201656471906_1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
@@ -982,9 +984,6 @@ Page 1 of 2: **1** · [2](software-2.md)
 | ↳ | Software Engineer 🔥 🛂 | California<br><sub>$90k–&#8288;$147,500/yr</sub> | Jul&nbsp;1 | <a href="https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011524"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer 🔥 🛂 | California<br><sub>$90k–&#8288;$147,500/yr</sub> | Jul&nbsp;1 | <a href="https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011516"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Software Engineer 🔥 🛂 | California<br><sub>$90k–&#8288;$147,500/yr</sub> | Jul&nbsp;1 | <a href="https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011539"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=gentex.com" width="20" height="20" align="absmiddle">&nbsp; **Gentex** | Machine Vision Development Engineer 1 🛂 | Holland,&nbsp;MI<br><sub>-</sub> | Jul&nbsp;1 | <a href="https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Machine-Vision-Development-Engineer-I_REQ026227"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=fortinet.com" width="20" height="20" align="absmiddle">&nbsp; **Fortinet** | Software Development Engineer | Santa&nbsp;Clara,&nbsp;CA<br><sub>-</sub> | Jun&nbsp;30 | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23408"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=simcorp.com" width="20" height="20" align="absmiddle">&nbsp; **Sim** | Founding Design Engineer | SF<br><sub>$190k–&#8288;$250k/yr</sub> | Jun&nbsp;29<br><sub>⚡&nbsp;&lt;1m</sub> | <a href="https://jobs.ashbyhq.com/sim/2aae9d88-23ae-4381-9591-8fe58574f86c/application?embed=true"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 
 **1** · [2](software-2.md)
 
