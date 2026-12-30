@@ -2,12 +2,13 @@
 
 # 📈 Quant new grad and entry-level roles
 
-All 60 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
+All 61 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=spglobal.com" width="20" height="20" align="absmiddle">&nbsp; **S&amp;P&nbsp;Global** | IMPACT Graduate - Upstream ✨ | Houston,&nbsp;TX<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Upstream_333544-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=eversana.com" width="20" height="20" align="absmiddle">&nbsp; **Eversana** | Associate Programmatic Media Trader ✨ | Chicago<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://jobs.smartrecruiters.com/EVERSANA1/744000169124942"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=wellsfargo.com" width="20" height="20" align="absmiddle">&nbsp; **Wells&nbsp;Fargo** | Securities Trading Program Analyst – Cash Equities Trading ✨ 🛂 | New&nbsp;York,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;24 | <a href="https://wd1.myworkdaysite.com/WellsFargoJobs/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Securities Trading Program Analyst – Cash Equities Trading ✨ 🛂 | New&nbsp;York,&nbsp;NY<br><sub>-</sub> | Dec&nbsp;24 | <a href="https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
