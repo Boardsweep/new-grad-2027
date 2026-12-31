@@ -2,7 +2,7 @@
 
 # 💻 Software engineering new grad and entry-level roles
 
-All 1,040 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
+All 1,037 open software engineering new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software), or [get them by email, free](https://boardsweep.io/new-grad/software?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_software).
 
 Page 2 of 2: [1](software.md) · **2**
 
@@ -10,9 +10,6 @@ Page 2 of 2: [1](software.md) · **2**
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
-| <img src="https://boardsweep.io/api/logo?domain=palantir.com" width="20" height="20" align="absmiddle">&nbsp; **Palantir** | Forward Deployed Software Engineer New Grad - Commercial 🔥 | NYC<br><sub>-</sub> | Jun&nbsp;29 | <a href="https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| ↳ | Software Engineer New Grad 🔥 | Denver,&nbsp;CO<br><sub>-</sub> | Jun&nbsp;29 | <a href="https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
-| <img src="https://boardsweep.io/api/logo?domain=northeastern.edu" width="20" height="20" align="absmiddle">&nbsp; **Northeastern University** | R&amp;D Software Engineer | Burlington,&nbsp;MA<br><sub>-</sub> | Jun&nbsp;27 | <a href="https://northeastern.wd1.myworkdayjobs.com/careers/job/Burlington-MA/Temporary-R-D-Software-Engineer_R123231"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=fidelity.com" width="20" height="20" align="absmiddle">&nbsp; **Fidelity Investments** | Software Engineer 🛂 | Jersey&nbsp;City,&nbsp;NJ<br><sub>$71k–&#8288;$134k/yr</sub> | Jun&nbsp;27 | <a href="https://fmr.wd1.myworkdayjobs.com/targeted/job/Jersey-City-NJ/XMLNAME-2026-Undergraduate---Leap--Software-Engineer--Jersey-City--NJ_2130181"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=varian.com" width="20" height="20" align="absmiddle">&nbsp; **Varian** | Software Engineer - DevOps/.NET/Azure | - | Jun&nbsp;27 | <a href="https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/HES/DevOps-Engineer_R-26937-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spacex.com" width="20" height="20" align="absmiddle">&nbsp; **SpaceX** | Software Engineer 🔥 | Hawthorne,&nbsp;CA<br><sub>$125k–&#8288;$150k/yr</sub> | Jun&nbsp;26<br><sub>⚡&nbsp;&lt;1m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/8605075002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

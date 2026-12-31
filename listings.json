@@ -1,5 +1,53 @@
 [
  {
+  "company": "Qualis",
+  "title": "Early Career Electrical Design Engineer",
+  "location": "Huntsville, AL",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&lang=en_US",
+  "date_posted": "2026-12-30T02:43:17+00:00",
+  "date_found": "2026-12-30T03:51:22.325000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Rocket Lab",
+  "title": "Systems Engineer I",
+  "location": "Tempe, AZ",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8245055003",
+  "date_posted": "2026-12-30T00:44:24+00:00",
+  "date_found": "2026-12-30T00:47:18.949000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Applied Materials",
+  "title": "Manufacturing Engineer I",
+  "location": "Austin, TX",
+  "pay": "$65,500–$90k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Engineer-I_R2636622",
+  "date_posted": "2026-12-29T23:42:28.185000+00:00",
+  "date_found": "2026-12-29T23:55:09.220000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "SpaceX",
   "title": "Manufacturing Engineer - Supplier Development (Starlink Aviation)",
   "location": "Woodinville, WA",
@@ -138,6 +186,22 @@
   "url": "https://jobs.ashbyhq.com/kepora/7ac152b1-d97e-4428-9423-f800d6011161",
   "date_posted": "2026-12-29T19:50:07.750943+00:00",
   "date_found": "2026-12-29T19:50:07.750943+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Apex Technology",
+  "title": "Avionics Engineer (Early)",
+  "location": "Los Angeles",
+  "pay": "$105k–$135k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.ashbyhq.com/apex-technology-inc/ac5eb84a-5305-4bc3-af1e-fc9017aa9e0d",
+  "date_posted": "2026-12-29T19:46:28.751000+00:00",
+  "date_found": "2026-12-30T01:50:08.094440+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -4816,88 +4880,6 @@
   "advanced_degree": false
  },
  {
-  "company": "SpaceX",
-  "title": "High-Speed Electro-Optical IC Engineer (RFIC Engineering)",
-  "location": "Redmond, WA",
-  "pay": "$135k–$160k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://boards.greenhouse.io/spacex/jobs/8997940002?gh_jid=8997940002",
-  "date_posted": "2026-12-23T02:29:18+00:00",
-  "date_found": "2026-12-23T02:32:22.014000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "SpaceX",
-  "title": "High-Speed Electro-Optical IC Engineer (RFIC Engineering)",
-  "location": "Palo Alto, CA",
-  "pay": "$150k–$175k/yr",
-  "tracks": [
-   "hardware"
-  ],
-  "url": "https://boards.greenhouse.io/spacex/jobs/8997915002?gh_jid=8997915002",
-  "date_posted": "2026-12-23T02:29:10+00:00",
-  "date_found": "2026-12-23T02:32:22.014000+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Capgemini",
-  "title": "GEN AI Engineer Junior",
-  "location": "MA",
-  "pay": null,
-  "tracks": [
-   "aiml",
-   "software"
-  ],
-  "url": "https://careers.capgemini.com/job/GEN-AI-Engineer-Junior/1460215133/",
-  "date_posted": "2026-12-23T02:00:00+00:00",
-  "date_found": "2026-12-23T02:51:54.475000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "NVIDIA",
-  "title": "New Grad 2027: Software Engineer, Full Stack",
-  "location": "Santa Clara, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://jobs.nvidia.com/careers/job/893399525317",
-  "date_posted": "2026-12-23T00:46:14+00:00",
-  "date_found": "2026-12-23T01:50:40.137093+00:00",
-  "top_company": true,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Apptronik",
-  "title": "Robotics Engineer - Humanoid Sim-to-Real",
-  "location": "Austin, TX",
-  "pay": null,
-  "tracks": [
-   "software",
-   "hardware"
-  ],
-  "url": "https://boards.greenhouse.io/apptronik/jobs/6304941004?gh_jid=6304941004",
-  "date_posted": "2026-12-23T00:20:01+00:00",
-  "date_found": "2026-12-23T00:23:20.233000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Genuine Parts Company",
   "title": "Software Engineer I",
   "location": "Birmingham, AL",
@@ -5523,22 +5505,6 @@
   "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278",
   "date_posted": "2026-12-22T00:09:25+00:00",
   "date_found": "2026-12-22T00:52:28.188000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Centene",
-  "title": "Data Analyst I Healthcare Analytics",
-  "location": "4 locations",
-  "pay": "$56,200–$101k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
-  "date_posted": "2026-12-22T00:00:00+00:00",
-  "date_found": "2026-12-22T23:54:16.312000+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
@@ -7132,22 +7098,6 @@
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": true
- },
- {
-  "company": "Leader Bank",
-  "title": "AI & Automation Engineer",
-  "location": "Arlington, MA",
-  "pay": "$75k–$85k/yr",
-  "tracks": [
-   "software"
-  ],
-  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917",
-  "date_posted": "2026-12-17T00:00:00+00:00",
-  "date_found": "2026-12-26T02:54:21.770000+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
  },
  {
   "company": "Saab",
