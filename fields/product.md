@@ -2,12 +2,13 @@
 
 # 📱 Product new grad and entry-level roles
 
-All 94 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
+All 95 open product new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product), or [get them by email, free](https://boardsweep.io/new-grad/product?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_product).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **SBTGlobalInc** | Jr. Solution Business Analyst (Korean Bilingual required) ✨ | Plano<br><sub>-</sub> | Dec&nbsp;30 | <a href="https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017664986"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=infinitecomputersolutions.com" width="20" height="20" align="absmiddle">&nbsp; **Infinite Computer Solutions** | Junior Product Manager | Georgia<br><sub>-</sub> | Dec&nbsp;29 | <a href="https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&amp;siteid=5008&amp;PageType=JobDetails&amp;jobid=59100"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=northwell.edu" width="20" height="20" align="absmiddle">&nbsp; **Northwell&nbsp;Health** | Associate Product Services &amp; Management Analyst ✨ | Lake Success, Nassau<br><sub>-</sub> | Dec&nbsp;29 | <a href="https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207148"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=niksun.com" width="20" height="20" align="absmiddle">&nbsp; **NIKSUN** | Junior Engineer, Product Mangement | Princeton,&nbsp;NJ<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&amp;jobId=9207477132141_4&amp;lang=en_US"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

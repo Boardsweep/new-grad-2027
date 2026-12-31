@@ -2,12 +2,13 @@
 
 # 📈 Quant new grad and entry-level roles
 
-All 62 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
+All 63 open quant new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant), or [get them by email, free](https://boardsweep.io/new-grad/quant?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_quant).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| **Aresmgmt** | Associate, US Liquid Credit, Quantitative Risk &amp; Research ✨ | Los Angeles, CA - Century City<br><sub>-</sub> | Dec&nbsp;30 | <a href="https://aresmgmt.wd1.myworkdayjobs.com/external/job/Los-Angeles-CA---Century-City/Associate--US-Liquid-Credit-Quantitative-Risk---Research_R8944"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spglobal.com" width="20" height="20" align="absmiddle">&nbsp; **S&amp;P&nbsp;Global** | IMPACT Graduate - Upstream ✨ | Houston,&nbsp;TX<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Upstream_333544-1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=key.com" width="20" height="20" align="absmiddle">&nbsp; **KeyBank** | Quantitative Analytics Associate - Capital | Remote - Brooklyn, OH +6<br><sub>$69k–&#8288;$105k/yr</sub> | Dec&nbsp;28 | <a href="https://keybank.wd5.myworkdayjobs.com/en-US/invite-only_career_site/job/Brooklyn-OH/Quantitative-Analytics-Associate---Capital_R-40080-2"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=eversana.com" width="20" height="20" align="absmiddle">&nbsp; **Eversana** | Associate Programmatic Media Trader ✨ | Chicago<br><sub>-</sub> | Dec&nbsp;28 | <a href="https://jobs.smartrecruiters.com/EVERSANA1/744000169124942"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
