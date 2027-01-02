@@ -2,12 +2,14 @@
 
 # 🔧 Hardware new grad and entry-level roles
 
-All 480 open hardware new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware), or [get them by email, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware).
+All 482 open hardware new grad and entry-level roles, newest first, every link the company's own posting. Filter by city or keyword on [boardsweep.io](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware), or [get them by email, free](https://boardsweep.io/new-grad/hardware?utm_source=github&utm_medium=readme&utm_campaign=new-grad&utm_content=field_hardware).
 
 <sub>🔥 Top company &nbsp; ✨ Not on the other public lists &nbsp; ⚡ Minutes from posting to us &nbsp; 🛂 No visa sponsorship &nbsp; 🇺🇸 U.S. citizenship required &nbsp; 🎓 Advanced degree required</sub>
 
 | Company | Role | Where and pay | Posted | &nbsp;Apply&nbsp; |
 | --- | --- | --- | --- | :---: |
+| <img src="https://boardsweep.io/api/logo?domain=cesiumastro.com" width="20" height="20" align="absmiddle">&nbsp; **CesiumAstro** | Communication Systems Engineer I 🛂 | El&nbsp;Segundo,&nbsp;CA<br><sub>$100k–&#8288;$121k/yr</sub> | Jan&nbsp;1 | <a href="https://jobs.lever.co/CesiumAstro/9ecbc8e5-007a-42a2-a7ca-56a27bfe59a1"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
+| <img src="https://boardsweep.io/api/logo?domain=amazon.com" width="20" height="20" align="absmiddle">&nbsp; **Amazon** | Cloud Hardware Development Engineer – Early Career 🔥 | 4&nbsp;locations<br><sub>-</sub> | Dec&nbsp;31 | <a href="https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | <img src="https://boardsweep.io/api/logo?domain=spacex.com" width="20" height="20" align="absmiddle">&nbsp; **SpaceX** | Integration &amp; Test Engineer (Composites Test) 🔥 ✨ | Hawthorne,&nbsp;CA<br><sub>$100k–&#8288;$130k/yr</sub> | Dec&nbsp;31<br><sub>⚡&nbsp;5m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | Hardware Reliability Specialist (Starlink Aviation) 🔥 ✨ | Woodinville,&nbsp;WA<br><sub>$37–&#8288;$44/hr</sub> | Dec&nbsp;31<br><sub>⚡&nbsp;7m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |
 | ↳ | RF Characterization Engineer (RFIC Engineering) 🔥 ✨ | Redmond,&nbsp;WA<br><sub>$140k–&#8288;$165k/yr</sub> | Dec&nbsp;31<br><sub>⚡&nbsp;5m</sub> | <a href="https://boards.greenhouse.io/spacex/jobs/9003938002?gh_jid=9003938002"><img src="../assets/apply.png" width="58" height="23" alt="Apply"></a> |

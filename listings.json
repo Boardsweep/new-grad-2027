@@ -1,5 +1,117 @@
 [
  {
+  "company": "Schumacher",
+  "title": "Data & Performance Analyst I",
+  "location": "Lafayette, LA",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://schumacher.wd1.myworkdayjobs.com/corporate-careers/job/Lafayette-LA/Data---Performance-Analyst-I_JR7219",
+  "date_posted": "2027-01-01T06:09:34.799000+00:00",
+  "date_found": "2027-01-01T06:11:11.039000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "CesiumAstro",
+  "title": "Communication Systems Engineer I",
+  "location": "El Segundo, CA",
+  "pay": "$100k–$121k/yr",
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://jobs.lever.co/CesiumAstro/9ecbc8e5-007a-42a2-a7ca-56a27bfe59a1",
+  "date_posted": null,
+  "date_found": "2027-01-01T04:53:06.176000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Omegahires",
+  "title": "Junior Java Developer",
+  "location": "Alpharetta, GA",
+  "pay": "$23–$33/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://omegahires.applytojob.com/apply/zAHabdAKYI",
+  "date_posted": "2027-01-01T00:01:39+00:00",
+  "date_found": "2027-01-01T00:08:05.931000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "SpaceX",
+  "title": "Data Engineer, Ground Network Engineering (Gateway)",
+  "location": "Redmond, WA",
+  "pay": "$140k–$165k/yr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002",
+  "date_posted": "2026-12-31T23:27:19+00:00",
+  "date_found": "2026-12-31T23:32:20.683000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "HMSA",
+  "title": "Associate AI Engineer",
+  "location": "Honolulu, HI",
+  "pay": null,
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+  "date_posted": "2026-12-31T23:10:33+00:00",
+  "date_found": "2026-12-31T23:53:31.523000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Akuna Capital",
+  "title": "Quantitative Researcher",
+  "location": "Chicago, IL",
+  "pay": "$150k/yr",
+  "tracks": [
+   "quant"
+  ],
+  "url": "https://www.akunacapital.com/careers/job/8522364/?gh_jid=8522364",
+  "date_posted": "2026-12-31T22:28:12+00:00",
+  "date_found": "2026-12-31T22:32:21.080000+00:00",
+  "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Medical Mutual of Ohio",
+  "title": "Software Developer I (Summer 2027 IT Boot Camper)",
+  "location": "Cleveland, OH",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+  "date_posted": "2026-12-31T20:32:58.277000+00:00",
+  "date_found": "2026-12-31T20:35:18.670000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
   "company": "CoreVC",
   "title": "Associate AI Engineer",
   "location": "Los Angeles, CA",
@@ -11,6 +123,22 @@
   "date_posted": "2026-12-31T19:50:04.685329+00:00",
   "date_found": "2026-12-31T19:50:04.685329+00:00",
   "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Amazon",
+  "title": "Cloud Hardware Development Engineer – Early Career",
+  "location": "4 locations",
+  "pay": null,
+  "tracks": [
+   "hardware"
+  ],
+  "url": "https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
+  "date_posted": "2026-12-31T19:41:02+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": true,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -269,6 +397,518 @@
   "date_posted": "2026-12-31T00:00:14+00:00",
   "date_found": "2026-12-31T00:05:18.913000+00:00",
   "top_company": true,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Fortinet",
+  "title": "Early Careers: Applied AI Engineer",
+  "location": "Sunnyvale, CA",
+  "pay": "$101,600–$124,200/yr",
+  "tracks": [
+   "aiml"
+  ],
+  "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T21:47:21.873000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eihu",
+  "title": "Software Engineer Associate",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620255",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T21:47:21.873000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eihu",
+  "title": "Software Engineer Associate",
+  "location": "Houston, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2620255",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T21:47:21.873000+00:00",
+  "top_company": false,
+  "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Payette, ID",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808363",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:59:17.773000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Garland, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808206",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Ludlow, VT",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808161",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Chicago, IL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808275",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Arlington, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808337",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Littleton, CO",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808192",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Baltimore, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808248",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Waxahachie, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808282",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Richardson, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808315",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "AMETEK",
+  "title": "Junior Applications Development Engineer",
+  "location": "Wayne, NJ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Ogallala, NE",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808291",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Lincroft, NJ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808177",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Corvallis, OR",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808245",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Coolidge, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808165",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Tucson, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808276",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Colorado Springs, CO",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808289",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Grants Pass, OR",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808280",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Lander, WY",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808303",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "United States",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808309",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Richardson, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808333",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Boston, MA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808258",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Battle Ground, WA",
+  "pay": "$16.38–$18.13/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808170",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Chandler, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808200",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Lewisville, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808240",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Bloomington, IL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808229",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Castro Valley, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808203",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Rancho Cordova, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808343",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "El Paso, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808331",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Oro Valley, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808339",
+  "date_posted": "2026-12-31T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
@@ -1030,6 +1670,518 @@
   "date_found": "2026-12-30T00:47:18.949000+00:00",
   "top_company": false,
   "no_sponsorship": true,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Melrose, MA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805827",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Damascus, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807803",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Bend, OR",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807801",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Burns, OR",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807880",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Las Vegas, NV",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807901",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "McKinney, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807878",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Dallas, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807891",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Carlsbad, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807762",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Pleasanton, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807790",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Marysville, WA",
+  "pay": "$16.76–$25.15/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807835",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Renton, WA",
+  "pay": "$16.76–$25.15/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808141",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "San Jose, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807866",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Shreveport, LA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807939",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Wichita Falls, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808135",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Lewistown, MT",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807923",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Canyon Country, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807757",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Mesquite, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807915",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Coeur d Alene, ID",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807862",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Mount Airy, MD",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807821",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Folsom, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807816",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "South Chicago Heights, IL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807788",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Niles, IL",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807921",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Kuna, ID",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807837",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Elmhurst, IL",
+  "pay": "$14.75–$15/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807904",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Littleton, CO",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808123",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Stow, MA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807848",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Frisco, TX",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807949",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "McKinleyville, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808128",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Longview, WA",
+  "pay": "$16.38–$18.13/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807811",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Casa Grande, AZ",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807905",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Mount Vernon, WA",
+  "pay": "$16.91–$25.15/hr",
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808098",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
+  "citizenship_required": false,
+  "advanced_degree": false
+ },
+ {
+  "company": "Eofd",
+  "title": "Front End Entry Level",
+  "location": "Oakley, CA",
+  "pay": null,
+  "tracks": [
+   "software"
+  ],
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788418",
+  "date_posted": "2026-12-30T00:00:00+00:00",
+  "date_found": "2026-12-31T20:53:02.340000+00:00",
+  "top_company": false,
+  "no_sponsorship": false,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -4959,22 +6111,6 @@
   "advanced_degree": false
  },
  {
-  "company": "Hewlett Packard Enterprise",
-  "title": "Software Engineer I",
-  "location": "Sunnyvale, CA",
-  "pay": null,
-  "tracks": [
-   "software"
-  ],
-  "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1",
-  "date_posted": "2026-12-24T21:50:20.772411+00:00",
-  "date_found": "2026-12-24T21:50:09.053116+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
   "company": "Gainwell Technologies",
   "title": "Associate Professional Application Designer",
   "location": "Gold River, CA",
@@ -5190,7 +6326,7 @@
   "company": "Databricks",
   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
   "location": "2 locations",
-  "pay": null,
+  "pay": "$150k–$160k/yr",
   "tracks": [
    "aiml",
    "software"
@@ -6375,22 +7511,6 @@
   "advanced_degree": false
  },
  {
-  "company": "University of South Florida",
-  "title": "Statistical Data Analyst (Master's)",
-  "location": "Tampa, FL",
-  "pay": null,
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45015",
-  "date_posted": "2026-12-18T20:40:21+00:00",
-  "date_found": "2026-12-25T18:50:05.847349+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": true
- },
- {
   "company": "Dell Technologies",
   "title": "Applied Data Scientist - User Insights",
   "location": "Austin, TX",
@@ -7308,22 +8428,6 @@
   "date_found": "2026-12-17T13:49:07.030000+00:00",
   "top_company": false,
   "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Red Hawk Technologies",
-  "title": "AI Engineer Entry Level",
-  "location": "Remote in USA",
-  "pay": "$40/hr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
-  "date_posted": "2026-12-16T23:21:45+00:00",
-  "date_found": "2026-12-16T23:51:18.107000+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
   "citizenship_required": false,
   "advanced_degree": false
  },
@@ -22662,38 +23766,6 @@
   "url": "https://job-boards.greenhouse.io/imbueunlisted/jobs/4404628009",
   "date_posted": "2026-09-11T23:18:08+00:00",
   "date_found": "2026-09-11T23:18:08+00:00",
-  "top_company": false,
-  "no_sponsorship": false,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "Garner Health",
-  "title": "Associate Applied Scientist",
-  "location": "NYC",
-  "pay": "$150k/yr",
-  "tracks": [
-   "aiml"
-  ],
-  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174213004",
-  "date_posted": "2026-09-11T22:00:54+00:00",
-  "date_found": "2026-09-11T22:07:06+00:00",
-  "top_company": false,
-  "no_sponsorship": true,
-  "citizenship_required": false,
-  "advanced_degree": false
- },
- {
-  "company": "DV Trading",
-  "title": "Quantitative Trader Graduate - DV Equities",
-  "location": "NYC",
-  "pay": "$80k–$100k/yr",
-  "tracks": [
-   "quant"
-  ],
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719106005",
-  "date_posted": "2026-09-11T14:41:48+00:00",
-  "date_found": "2026-09-11T22:29:11+00:00",
   "top_company": false,
   "no_sponsorship": false,
   "citizenship_required": false,
